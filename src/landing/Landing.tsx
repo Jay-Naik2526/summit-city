@@ -19,6 +19,7 @@ import { APTITUDE, CORE, DESIGN, QUESTIONS, SQL } from '../data/prep';
 import { addDays, todayISO } from '../lib/dates';
 import type { Mode } from '../auth/AuthPage';
 import { Personalise } from './Personalise';
+import { Features, Footer } from './Features';
 import { RoleSlots, toggleRole } from '../onboarding/RoleSlots';
 import { EASE, Reveal, Skyline, Stat, Words } from './parts';
 import '../styles/landing.css';
@@ -44,8 +45,8 @@ export function Landing({ onStart }: { onStart: (m: Mode) => void }) {
         </a>
         <nav className="lp-nav-links">
           <a href="#personal">How it’s personal</a>
+          <a href="#features">Features</a>
           <a href="#roles">Roles</a>
-          <a href="#inside">What’s inside</a>
           <button className="lp-login" onClick={() => onStart('login')}>
             Log in
           </button>
@@ -57,14 +58,12 @@ export function Landing({ onStart }: { onStart: (m: Mode) => void }) {
 
       <Climb onStart={onStart} />
       <Personalise onStart={onStart} />
+      <Features />
       <RolePicker onStart={onStart} />
       <Inside />
       <Final onStart={onStart} />
 
-      <footer className="lp-foot small muted">
-        <span>Summit City</span>
-        <span>Problems from NeetCode 150 · company lists from public LeetCode data · courses from Coursera</span>
-      </footer>
+      <Footer onStart={() => onStart('signup')} />
     </div>
   );
 }
