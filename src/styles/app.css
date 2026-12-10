@@ -3862,3 +3862,27 @@ body:has(.ob-foot) .coffee-fab {
     transition: none;
   }
 }
+
+/* Prep sections ranked for the role: key ones marked, optional ones tucked away */
+.prep-key {
+  color: var(--amber);
+}
+.prep-tab.optional {
+  color: var(--muted);
+}
+.prep-tab.optional.on {
+  color: var(--text-2);
+}
+.prep-more {
+  color: var(--muted);
+  border: 1px dashed var(--line-2);
+}
+.prep-rare {
+  margin: 0 0 16px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--raised);
+  border: 1px solid var(--line);
+  color: var(--text-2);
+  font-size: 13px;
+}

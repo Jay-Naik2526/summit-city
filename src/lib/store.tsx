@@ -2,7 +2,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useReducer,
 import type { AppState, Application, Attempt, Lang, Push, Result } from '../types';
 import type { Plan } from '../types';
 import type { Course } from '../data/courses';
-import type { PrepSection, RoleId } from '../data/roles';
+import type { PrepSection, Priority, RoleId } from '../data/roles';
 import type { Resolved } from './setup';
 import { markSynced, writeCache } from './storage';
 import { ApiError, api } from './api';
@@ -122,6 +122,7 @@ interface Store {
   courses: Course[];
   roles: RoleId[];
   prep: PrepSection[];
+  priority: Record<PrepSection, Priority>;
   original: boolean;
   dispatch: (a: Action) => void;
   sync: SyncStatus;
@@ -143,7 +144,7 @@ function useToday(): string {
  * cache at once and sent to MongoDB shortly after (batched while typing).
  */
 export function StoreProvider({ userId, initial, setup, children }: { userId: string; initial: AppState; setup: Resolved; children: ReactNode }) {
-  const { plan, courses, roles, prep, original } = setup;
+  const { plan, courses, roles, prep, priority, original } = setup;
   const [state, dispatch] = useReducer(reducer, initial);
   const today = useToday();
   const [sync, setSync] = useState<SyncStatus>('saved');
@@ -207,8 +208,8 @@ export function StoreProvider({ userId, initial, setup, children }: { userId: st
 
   const model = useMemo(() => buildModel(plan, courses, state, today), [plan, courses, state, today]);
   const value = useMemo(
-    () => ({ state, model, dispatch, sync, plan, courses, roles, prep, original }),
-    [state, model, sync, plan, courses, roles, prep, original],
+    () => ({ state, model, dispatch, sync, plan, courses, roles, prep, priority, original }),
+    [state, model, sync, plan, courses, roles, prep, priority, original],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

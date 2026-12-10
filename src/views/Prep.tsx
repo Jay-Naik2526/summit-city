@@ -1,5 +1,5 @@
 import { ROLE_TOPICS } from '../data/roleTopics';
-import { roleById, type RoleId } from '../data/roles';
+import { optionalFor, roleById, type RoleId } from '../data/roles';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Building2, Check, ChevronRight, ExternalLink, FileText, Pencil, Plus, Trash2 } from 'lucide-react';
@@ -63,7 +63,7 @@ const TOPIC_GROUPS = [...CORE, ...APTITUDE, ...DESIGN, ...SQL_GROUPS];
 const groupOf = (id: string) => TOPIC_GROUPS.find((g) => g.items.some((i) => i.id === id));
 
 export function PrepView({ onOpenCompany }: { onOpenCompany: (name: string) => void }) {
-  const { state, prep, original, roles } = useStore();
+  const { state, prep, priority, original, roles } = useStore();
   const roleGroups = useMemo(() => (original ? [] : roleGroupsFor(roles)), [original, roles]);
   const roleIds = roleGroups.flatMap((g) => g.items.map((i) => i.id));
   const [section, setSection] = useState<Section>(() => {
@@ -93,6 +93,11 @@ export function PrepView({ onOpenCompany }: { onOpenCompany: (name: string) => v
   ];
   // Other accounts see their role's priorities first
   if (!original) sections.sort((a, b) => prep.indexOf(a.id) - prep.indexOf(b.id));
+  const main = sections.filter((s) => priority[s.id] !== 'optional');
+  const extra = sections.filter((s) => priority[s.id] === 'optional');
+  const [showExtra, setShowExtra] = useState(false);
+  const extraOpen = showExtra || extra.some((s) => s.id === section);
+  const rareFor = priority[section] === 'optional' ? optionalFor(roles, section).map((r) => r.name.toLowerCase()) : [];
 
   return (
     <div className="page view-prep">
@@ -104,13 +109,37 @@ export function PrepView({ onOpenCompany }: { onOpenCompany: (name: string) => v
       </header>
 
       <nav className="prep-nav" aria-label="Prep sections">
-        {sections.map((s) => (
-          <button key={s.id} className={section === s.id ? 'prep-tab on' : 'prep-tab'} aria-current={section === s.id ? 'page' : undefined} onClick={() => setSection(s.id)}>
-            <span>{s.label}</span>
-            <span className="prep-tab-meta num">{s.meta}</span>
+        {(extraOpen ? [...main, ...extra] : main).map((s) => {
+          const p = priority[s.id];
+          return (
+            <button
+              key={s.id}
+              className={['prep-tab', section === s.id && 'on', p === 'optional' && 'optional'].filter(Boolean).join(' ')}
+              aria-current={section === s.id ? 'page' : undefined}
+              onClick={() => setSection(s.id)}
+            >
+              <span>{s.label}</span>
+              <span className="prep-tab-meta num">
+                {p === 'key' && s.id !== 'role' && <span className="prep-key">Key · </span>}
+                {p === 'optional' && <span>Optional · </span>}
+                {s.meta}
+              </span>
+            </button>
+          );
+        })}
+        {extra.length > 0 && !extraOpen && (
+          <button className="prep-tab prep-more" onClick={() => setShowExtra(true)}>
+            <span>+{extra.length} optional</span>
+            <span className="prep-tab-meta">rarely asked for you</span>
           </button>
-        ))}
+        )}
       </nav>
+
+      {rareFor.length > 0 && (
+        <p className="prep-rare">
+          Rarely asked in {joinNames(rareFor)} interviews. Do your key sections first and come back here if you have time.
+        </p>
+      )}
 
       {section === 'role' && <Checklists groups={roleGroups} />}
       {section === 'core' && <Checklists groups={CORE} onOpen={setTopic} />}
@@ -141,6 +170,8 @@ export function PrepView({ onOpenCompany }: { onOpenCompany: (name: string) => v
     </div>
   );
 }
+
+const joinNames = (names: string[]) => (names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}` : names[0]);
 
 /* --------------------------------------------------------------- checklists */
 

@@ -3,7 +3,7 @@ import tiers from '../data/tiers.json';
 import extras from '../data/extras.json';
 import programs from '../data/programs.json';
 import { COURSES, type Course, type LandmarkKind, type ProgramCourse } from '../data/courses';
-import { DEPTH_LABEL, ROLES, combineRoles, roleById, type Depth, type PrepSection, type RoleId } from '../data/roles';
+import { DEPTH_LABEL, ROLES, combineRoles, roleById, type Depth, type PrepSection, type Priority, type RoleId } from '../data/roles';
 import type { Day, Difficulty, Lang, Plan, Problem, Week } from '../types';
 import { addDays, diffDays, fromISO } from './dates';
 
@@ -352,6 +352,7 @@ export interface Resolved {
   courses: Course[];
   roles: RoleId[];
   prep: PrepSection[];
+  priority: Record<PrepSection, Priority>;
   original: boolean;
 }
 
@@ -359,13 +360,16 @@ export interface Resolved {
 export function resolveSetup(setup: Setup): Resolved {
   if (setup.kind === 'original' || !setup.plan || !setup.answers) {
     // The first account: the hand-made plan and its five programs, unchanged
-    return { plan: BASE_PLAN, courses: COURSES, roles: ['ai-engineer', 'sde-product'], prep: ROLES[0].prep, original: true };
+    const roles: RoleId[] = ['ai-engineer', 'sde-product'];
+    return { plan: BASE_PLAN, courses: COURSES, roles, prep: ROLES[0].prep, priority: combineRoles(roles).priority, original: true };
   }
+  const { prep, priority } = combineRoles(setup.answers.roles);
   return {
     plan: setup.plan,
     courses: coursesFrom(setup.courses ?? []),
     roles: setup.answers.roles,
-    prep: combineRoles(setup.answers.roles).prep,
+    prep,
+    priority,
     original: false,
   };
 }

@@ -262,14 +262,70 @@ export const roleById = (id: string) => ROLES.find((r) => r.id === id);
 
 const DEPTH_RANK: Record<Depth, number> = { light: 0, basic: 1, core: 2, full: 3 };
 
-/** Two roles together: the deeper DSA, both sets of programs, the main role's prep order */
+/** How much a prep section matters for a role: first in line, worth doing, or rarely asked */
+export type Priority = 'key' | 'useful' | 'optional';
+
+/** Shared sections a role's interviews rarely ask about. Stories and applications are never optional */
+const OPTIONAL_PREP: Record<RoleId, PrepSection[]> = {
+  'sde-product': ['aptitude'],
+  'sde-service': ['design'],
+  backend: ['aptitude'],
+  'ml-engineer': ['aptitude'],
+  'ai-engineer': ['aptitude'],
+  'data-engineer': ['aptitude'],
+  'cloud-engineer': ['sql', 'aptitude'],
+  frontend: ['sql', 'aptitude'],
+  fullstack: ['aptitude'],
+  mobile: ['sql', 'aptitude'],
+  'data-analyst': ['core', 'design'],
+  'data-scientist': ['design'],
+  devops: ['sql', 'aptitude'],
+  security: ['sql', 'design'],
+  qa: ['design'],
+  'business-analyst': ['core', 'design'],
+  'product-manager': ['core', 'design'],
+  embedded: ['sql', 'design'],
+};
+
+/** The sections a role should do first: its top two that hold study material */
+function keyPrep(role: Role): PrepSection[] {
+  return role.prep.filter((s) => s !== 'apps' && !OPTIONAL_PREP[role.id].includes(s)).slice(0, 2);
+}
+
+/** Roles among these for which a section is rarely asked */
+export function optionalFor(ids: RoleId[], section: PrepSection): Role[] {
+  return ids.map(roleById).filter((r): r is Role => Boolean(r) && OPTIONAL_PREP[r!.id].includes(section));
+}
+
+/**
+ * Two roles together: the deeper DSA, both sets of programs, and the prep of both.
+ * A section ranks as high as either role puts it, counts as key if it is key for
+ * either, and is optional only when it is optional for both. Optional ones go last.
+ */
 export function combineRoles(ids: string[]) {
   const roles = ids.map(roleById).filter((r): r is Role => Boolean(r));
   const depth = roles.reduce<Depth>((d, r) => (DEPTH_RANK[r.depth] > DEPTH_RANK[d] ? r.depth : d), 'light');
   const programs = [...new Set(roles.flatMap((r) => r.programs))];
-  // Role topics come first, then the main role's order of the shared sections
-  const prep: PrepSection[] = ['role', ...(roles[0]?.prep ?? ALL_PREP)];
-  return { roles, depth, programs, prep };
+
+  const priority = {} as Record<PrepSection, Priority>;
+  for (const s of ALL_PREP) {
+    if (roles.length === 0) priority[s] = 'useful';
+    else if (roles.some((r) => keyPrep(r).includes(s))) priority[s] = 'key';
+    else if (roles.every((r) => OPTIONAL_PREP[r.id].includes(s))) priority[s] = 'optional';
+    else priority[s] = 'useful';
+  }
+  priority.role = 'key';
+
+  // Best place either role gives it; ties go to the main role's order
+  const rank = (s: PrepSection) => {
+    if (roles.length === 0) return ALL_PREP.indexOf(s);
+    const best = Math.min(...roles.map((r) => r.prep.indexOf(s)));
+    return best * 10 + roles[0].prep.indexOf(s) / 10;
+  };
+  const weight = { key: 0, useful: 1, optional: 2 };
+  const shared = [...ALL_PREP].sort((a, b) => weight[priority[a]] - weight[priority[b]] || rank(a) - rank(b));
+  const prep: PrepSection[] = ['role', ...shared];
+  return { roles, depth, programs, prep, priority };
 }
 
 export const DEPTH_LABEL: Record<Depth, string> = {

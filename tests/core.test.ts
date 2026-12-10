@@ -14,7 +14,7 @@ import { DETAILS } from '../src/data/details';
 import { companyCount, videoId } from '../src/data/extras';
 import type { AppState, Attempt, Day, Result } from '../src/types';
 import { BASE_PLAN, COMPANY_OPTIONS, PROGRAM_INFO, buildPreview, coursesFrom, poolFor, resolveSetup, validateAnswers, type Answers } from '../src/lib/setup';
-import { ROLES, ROLE_GROUPS } from '../src/data/roles';
+import { ROLES, ROLE_GROUPS, combineRoles } from '../src/data/roles';
 import { ROLE_TOPICS } from '../src/data/roleTopics';
 import programs from '../src/data/programs.json';
 import extras from '../src/data/extras.json';
@@ -321,5 +321,46 @@ describe('roles and companies', () => {
     expect(amazon(aimed)).toBeGreaterThanOrEqual(amazon(plain));
     expect(validateAnswers({ ...base, companies: ['Amazon', 'Not a company', 'Google'] }).companies).toEqual(['Amazon', 'Google']);
     expect(COMPANY_OPTIONS.slice(0, 3)).toContain('Amazon');
+  });
+});
+
+describe('interview prep per role', () => {
+  it('marks the role\'s top sections key and rarely-asked ones optional', () => {
+    const { prep, priority } = combineRoles(['data-analyst']);
+    expect(priority.sql).toBe('key');
+    expect(priority.aptitude).toBe('key');
+    expect(priority.design).toBe('optional');
+    expect(priority.core).toBe('optional');
+    expect(prep[0]).toBe('role');
+    expect(prep.slice(-2).sort()).toEqual(['core', 'design']);
+  });
+
+  it('never makes stories or applications optional', () => {
+    for (const id of ['data-analyst', 'product-manager', 'cloud-engineer', 'sde-service']) {
+      const { priority } = combineRoles([id]);
+      expect(priority.stories).not.toBe('optional');
+      expect(priority.apps).not.toBe('optional');
+    }
+  });
+
+  it('merges two roles: key for either, optional only if optional for both', () => {
+    const { prep, priority } = combineRoles(['sde-product', 'data-analyst']);
+    expect(priority.core).toBe('key'); // key for SDE, optional for analyst
+    expect(priority.sql).toBe('key'); // key for analyst
+    expect(priority.design).toBe('key');
+    expect(priority.aptitude).toBe('key'); // optional for SDE, key for analyst
+    expect(prep.indexOf('sql')).toBeLessThan(prep.indexOf('stories'));
+    const both = combineRoles(['frontend', 'mobile']);
+    expect(both.priority.sql).toBe('optional');
+    expect(both.prep.slice(-2).sort()).toEqual(['aptitude', 'sql']);
+  });
+
+  it('lists every shared section once, after the role section', () => {
+    for (const ids of [['backend'], ['ml-engineer', 'qa'], ['embedded', 'security']]) {
+      const { prep } = combineRoles(ids);
+      expect(prep[0]).toBe('role');
+      expect(new Set(prep).size).toBe(prep.length);
+      expect(prep).toHaveLength(7);
+    }
   });
 });
