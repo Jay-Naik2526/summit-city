@@ -1,3 +1,3 @@
-import { handle } from '../../server/router';
+import { handle } from '../_lib/router.mjs';
 
 export const POST = handle;
