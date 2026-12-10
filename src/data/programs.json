@@ -1,0 +1,1984 @@
+{
+  "ibm-rag-agentic": {
+    "url": "https://www.coursera.org/professional-certificates/ibm-rag-and-agentic-ai",
+    "courses": [
+      {
+        "slug": "develop-generative-ai-applications-get-started",
+        "name": "Develop Generative AI Applications: Get Started",
+        "url": "https://www.coursera.org/learn/develop-generative-ai-applications-get-started",
+        "hours": 10.0,
+        "modules": [
+          "Foundations of Generative AI and Prompt Engineering",
+          "Introduction to LangChain in GenAI Applications",
+          "Build a Generative AI Application with LangChain"
+        ]
+      },
+      {
+        "slug": "build-rag-applications-get-started",
+        "name": "Build RAG Applications: Get Started",
+        "url": "https://www.coursera.org/learn/build-rag-applications-get-started",
+        "hours": 6.5,
+        "modules": [
+          "Introduction to RAG",
+          "Build Apps with RAG",
+          "Build RAG Apps with LlamaIndex"
+        ]
+      },
+      {
+        "slug": "vector-databases-for-rag-an-introduction",
+        "name": "Vector Databases for RAG: An Introduction",
+        "url": "https://www.coursera.org/learn/vector-databases-for-rag-an-introduction",
+        "hours": 9.1,
+        "modules": [
+          "Introduction to Vector Databases and Chroma DB",
+          "Vector Databases for Recommendation Systems and RAG"
+        ]
+      },
+      {
+        "slug": "advanced-rag-with-vector-databases-and-retrievers",
+        "name": "Advanced RAG with Vector Databases and Retrievers",
+        "url": "https://www.coursera.org/learn/advanced-rag-with-vector-databases-and-retrievers",
+        "hours": 7.7,
+        "modules": [
+          "Advanced Retrievers for RAG",
+          "Build a Comprehensive RAG Application"
+        ]
+      },
+      {
+        "slug": "build-multimodal-generative-ai-applications",
+        "name": "Build Multimodal Generative AI Applications",
+        "url": "https://www.coursera.org/learn/build-multimodal-generative-ai-applications",
+        "hours": 8.5,
+        "modules": [
+          "Foundations of Multimodal AI",
+          "Integrating Visual and Video Modalities",
+          "Advanced Multimodal Applications"
+        ]
+      },
+      {
+        "slug": "fundamentals-of-building-ai-agents",
+        "name": "Fundamentals of Building AI Agents",
+        "url": "https://www.coursera.org/learn/fundamentals-of-building-ai-agents",
+        "hours": 11.4,
+        "modules": [
+          "Foundations of Tool Calling and Chaining",
+          "LCEL and Manual Tool Calling in LangChain",
+          "Using Built-in Agents in LangChain"
+        ]
+      },
+      {
+        "slug": "agentic-ai-with-langchain-and-langgraph",
+        "name": "Agentic AI with LangChain and LangGraph",
+        "url": "https://www.coursera.org/learn/agentic-ai-with-langchain-and-langgraph",
+        "hours": 10.9,
+        "modules": [
+          "Introduction to LangGraph",
+          "Build Self-Improving Agents with LangGraph",
+          "Multi-Agent Systems and Agentic RAG with LangGraph"
+        ]
+      },
+      {
+        "slug": "agentic-ai-with-langgraph-crewai-autogen-and-beeai",
+        "name": "Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI",
+        "url": "https://www.coursera.org/learn/agentic-ai-with-langgraph-crewai-autogen-and-beeai",
+        "hours": 13.6,
+        "modules": [
+          "Agentic Frameworks and LangGraph Design Patterns for Effective AI Systems",
+          "CrewAI Fundamentals and Advanced Applications",
+          "Alternative Agentic Frameworks: BeeAI and AG2 (AutoGen)"
+        ]
+      },
+      {
+        "slug": "build-ai-agents-using-mcp",
+        "name": "Build AI Agents using MCP",
+        "url": "https://www.coursera.org/learn/build-ai-agents-using-mcp",
+        "hours": 10.1,
+        "modules": [
+          "Getting Started with MCP",
+          "MCP Server",
+          "MCP Hosts and Clients"
+        ]
+      },
+      {
+        "slug": "rag-and-agentic-ai-capstone-project",
+        "name": "RAG and Agentic AI Capstone Project",
+        "url": "https://www.coursera.org/learn/rag-and-agentic-ai-capstone-project",
+        "hours": 14.3,
+        "modules": [
+          "Module 1: Build a Structured Generative AI Application",
+          "Module 2: Design a Multimodal RAG System",
+          "Module 3: Combine Agents into a Multi-Agent System",
+          "Module 4: Integrate Agents, RAG, and Tools with MCP",
+          "Module 5: Final Project and Course Wrap-Up"
+        ]
+      }
+    ]
+  },
+  "ml-specialization": {
+    "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+    "courses": [
+      {
+        "slug": "machine-learning",
+        "name": "Supervised Machine Learning: Regression and Classification",
+        "url": "https://www.coursera.org/learn/machine-learning",
+        "hours": 33.3,
+        "modules": [
+          "Week 1: Introduction to Machine Learning",
+          "Week 2: Regression with multiple input variables",
+          "Week 3: Classification"
+        ]
+      },
+      {
+        "slug": "advanced-learning-algorithms",
+        "name": "Advanced Learning Algorithms",
+        "url": "https://www.coursera.org/learn/advanced-learning-algorithms",
+        "hours": 34.3,
+        "modules": [
+          "Neural Networks",
+          "Neural network training",
+          "Advice for applying machine learning",
+          "Decision trees"
+        ]
+      },
+      {
+        "slug": "unsupervised-learning-recommenders-reinforcement-learning",
+        "name": "Unsupervised Learning, Recommenders, Reinforcement Learning",
+        "url": "https://www.coursera.org/learn/unsupervised-learning-recommenders-reinforcement-learning",
+        "hours": 27.9,
+        "modules": [
+          "Unsupervised learning",
+          "Recommender systems",
+          "Reinforcement learning"
+        ]
+      }
+    ]
+  },
+  "aws-solutions-architect": {
+    "url": "https://www.coursera.org/professional-certificates/aws-cloud-solutions-architect",
+    "courses": [
+      {
+        "slug": "aws-cloud-technical-essentials",
+        "name": "AWS Cloud Technical Essentials",
+        "url": "https://www.coursera.org/learn/aws-cloud-technical-essentials",
+        "hours": 20.6,
+        "modules": [
+          "Week 1: AWS Overview and Security",
+          "Week 2: Compute & Networking",
+          "Week 3: Storage & Databases on AWS",
+          "Week 4: Monitoring & Optimization"
+        ]
+      },
+      {
+        "slug": "architecting-solutions-on-aws",
+        "name": "Architecting Solutions on AWS",
+        "url": "https://www.coursera.org/learn/architecting-solutions-on-aws",
+        "hours": 22.1,
+        "modules": [
+          "Designing a serverless web backend on AWS",
+          "Designing a serverless data analytics solution on AWS",
+          "Designing a hybrid solution for container based workloads on AWS",
+          "Designing a solution following account governance and management best practices"
+        ]
+      },
+      {
+        "slug": "introduction-to-designing-data-lakes-in-aws",
+        "name": "Building Data Lakes on AWS",
+        "url": "https://www.coursera.org/learn/introduction-to-designing-data-lakes-in-aws",
+        "hours": 11.1,
+        "modules": [
+          "Module 1: Introduction to Data Lakes",
+          "Module 2: Data ingestion, cataloging, and preparation",
+          "Module 3: Building a data lake with AWS Lake Formation",
+          "Module 4: Data processing and analytics",
+          "Module 5: AWS Lake Formation additional configurations and capabilities",
+          "Module 6: Modern data architecture on AWS"
+        ]
+      },
+      {
+        "slug": "aws-certified-solutions-architect-associate",
+        "name": "Exam Prep: AWS Certified Solutions Architect - Associate",
+        "url": "https://www.coursera.org/learn/aws-certified-solutions-architect-associate",
+        "hours": 8.5,
+        "modules": [
+          "Welcome to the Course",
+          "Domain 1",
+          "Domain 2",
+          "Domain 3",
+          "Domain 4",
+          "Determine exam readiness"
+        ]
+      }
+    ]
+  },
+  "pytorch-deep-learning": {
+    "url": "https://www.coursera.org/professional-certificates/pytorch-for-deep-learning",
+    "courses": [
+      {
+        "slug": "pytorch-fundamentals",
+        "name": "PyTorch: Fundamentals",
+        "url": "https://www.coursera.org/learn/pytorch-fundamentals",
+        "hours": 24.2,
+        "modules": [
+          "Getting Started with PyTorch",
+          "The PyTorch Workflow",
+          "Data Management in PyTorch",
+          "Core Neural Network Components"
+        ]
+      },
+      {
+        "slug": "pytorch-techniques-and-ecosystem-tools",
+        "name": "PyTorch: Techniques and Ecosystem Tools",
+        "url": "https://www.coursera.org/learn/pytorch-techniques-and-ecosystem-tools",
+        "hours": 33.0,
+        "modules": [
+          "Hyperparameter Optimization",
+          "Working with Images using TorchVision",
+          "Working with Text using Hugging Face",
+          "Efficient Training Pipelines"
+        ]
+      },
+      {
+        "slug": "pytorch-advanced-architectures-and-deployment",
+        "name": "PyTorch: Advanced Architectures and Deployment",
+        "url": "https://www.coursera.org/learn/pytorch-advanced-architectures-and-deployment",
+        "hours": 30.7,
+        "modules": [
+          "Designing Custom Architectures",
+          "Specialized Approaches to Vision in PyTorch",
+          "Specialized Approaches to Natural Language Processing in Pytorch",
+          "Preparing Models for Deployment in PyTorch"
+        ]
+      }
+    ]
+  },
+  "ml-in-production": {
+    "url": "https://www.coursera.org/learn/introduction-to-machine-learning-in-production",
+    "courses": [
+      {
+        "slug": "introduction-to-machine-learning-in-production",
+        "name": "Machine Learning in Production",
+        "url": "https://www.coursera.org/learn/introduction-to-machine-learning-in-production",
+        "hours": 11.1,
+        "modules": [
+          "Week 1: Overview of the ML Lifecycle and Deployment",
+          "Week 2: Modeling Challenges and Strategies",
+          "Week 3: Data Definition and Baseline"
+        ]
+      }
+    ]
+  },
+  "meta-back-end": {
+    "url": "https://www.coursera.org/professional-certificates/meta-back-end-developer",
+    "courses": [
+      {
+        "slug": "introduction-to-back-end-development",
+        "name": "Introduction to Back-End Development",
+        "url": "https://www.coursera.org/learn/introduction-to-back-end-development",
+        "hours": 18.9,
+        "modules": [
+          "Get started with web development",
+          "Introduction to HTML and CSS",
+          "UI Frameworks",
+          "End-of-Course Graded Assessment"
+        ]
+      },
+      {
+        "slug": "programming-in-python",
+        "name": "Programming in Python",
+        "url": "https://www.coursera.org/learn/programming-in-python",
+        "hours": 44.5,
+        "modules": [
+          "Getting started with Python",
+          "Basic Programming with Python",
+          "Programming paradigms",
+          "Modules, packages, libraries and tools",
+          "End-of-Course Graded Assessment"
+        ]
+      },
+      {
+        "slug": "introduction-to-version-control",
+        "name": "Version Control",
+        "url": "https://www.coursera.org/learn/introduction-to-version-control",
+        "hours": 15.7,
+        "modules": [
+          "Software collaboration",
+          "Command Line",
+          "Working with Git",
+          "Graded Assessment"
+        ]
+      },
+      {
+        "slug": "intro-to-databases-back-end-development",
+        "name": "Introduction to Databases for Back-End Development",
+        "url": "https://www.coursera.org/learn/intro-to-databases-back-end-development",
+        "hours": 27.1,
+        "modules": [
+          "Introduction to Databases",
+          "Create, Read, Update and Delete (CRUD) Operations",
+          "SQL Operators and sorting and filtering data",
+          "Database design",
+          "Graded assessment"
+        ]
+      },
+      {
+        "slug": "django-web-framework",
+        "name": "Django Web Framework",
+        "url": "https://www.coursera.org/learn/django-web-framework",
+        "hours": 43.4,
+        "modules": [
+          "Introduction to Django",
+          "Views",
+          "Models",
+          "Templates",
+          "Course summary and graded project assessment"
+        ]
+      },
+      {
+        "slug": "apis",
+        "name": "APIs",
+        "url": "https://www.coursera.org/learn/apis",
+        "hours": 20.2,
+        "modules": [
+          "REST APIs",
+          "Django REST Framework",
+          "Advanced API Development",
+          "Final Project Assessment"
+        ]
+      },
+      {
+        "slug": "the-full-stack",
+        "name": "The Full Stack",
+        "url": "https://www.coursera.org/learn/the-full-stack",
+        "hours": 24.4,
+        "modules": [
+          "Introduction to the full stack",
+          "Front-end technologies",
+          "The full stack using Django",
+          "Production environments",
+          "Final project"
+        ]
+      },
+      {
+        "slug": "back-end-developer-capstone",
+        "name": "Back-End Developer Capstone",
+        "url": "https://www.coursera.org/learn/back-end-developer-capstone",
+        "hours": 20.3,
+        "modules": [
+          "Starting the Project",
+          "Project Functionality",
+          "Security and Testing",
+          "Project Assessment"
+        ]
+      },
+      {
+        "slug": "coding-interview-preparation",
+        "name": "Coding Interview Preparation",
+        "url": "https://www.coursera.org/learn/coding-interview-preparation",
+        "hours": 11.5,
+        "modules": [
+          "Introduction to the coding interview",
+          "Introduction to Data Structures",
+          "Introduction to Algorithms",
+          "Final project"
+        ]
+      }
+    ]
+  },
+  "deep-learning-specialization": {
+    "url": "https://www.coursera.org/specializations/deep-learning",
+    "courses": [
+      {
+        "slug": "neural-networks-deep-learning",
+        "name": "Neural Networks and Deep Learning",
+        "url": "https://www.coursera.org/learn/neural-networks-deep-learning",
+        "hours": 24.6,
+        "modules": [
+          "Introduction to Deep Learning",
+          "Neural Networks Basics",
+          "Shallow Neural Networks",
+          "Deep Neural Networks"
+        ]
+      },
+      {
+        "slug": "deep-neural-network",
+        "name": "Improving Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization",
+        "url": "https://www.coursera.org/learn/deep-neural-network",
+        "hours": 23.6,
+        "modules": [
+          "Practical Aspects of Deep Learning",
+          "Optimization Algorithms",
+          "Hyperparameter Tuning, Batch Normalization and Programming Frameworks"
+        ]
+      },
+      {
+        "slug": "machine-learning-projects",
+        "name": "Structuring Machine Learning Projects",
+        "url": "https://www.coursera.org/learn/machine-learning-projects",
+        "hours": 6.6,
+        "modules": [
+          "ML Strategy",
+          "ML Strategy"
+        ]
+      },
+      {
+        "slug": "convolutional-neural-networks",
+        "name": "Convolutional Neural Networks",
+        "url": "https://www.coursera.org/learn/convolutional-neural-networks",
+        "hours": 35.7,
+        "modules": [
+          "Foundations of Convolutional Neural Networks",
+          "Deep Convolutional Models: Case Studies",
+          "Object Detection",
+          "Special Applications: Face recognition & Neural Style Transfer"
+        ]
+      },
+      {
+        "slug": "nlp-sequence-models",
+        "name": "Sequence Models",
+        "url": "https://www.coursera.org/learn/nlp-sequence-models",
+        "hours": 37.1,
+        "modules": [
+          "Recurrent Neural Networks",
+          "Natural Language Processing & Word Embeddings",
+          "Sequence Models & Attention Mechanism",
+          "Transformer Network"
+        ]
+      }
+    ]
+  },
+  "ibm-data-engineering": {
+    "url": "https://www.coursera.org/professional-certificates/ibm-data-engineer",
+    "courses": [
+      {
+        "slug": "introduction-to-data-engineering",
+        "name": "Introduction to Data Engineering",
+        "url": "https://www.coursera.org/learn/introduction-to-data-engineering",
+        "hours": 14.1,
+        "modules": [
+          "What is Data Engineering?",
+          "The Data Engineering Ecosystem",
+          "Data Engineering Lifecycle",
+          "Career Opportunities and Data Engineering in Action"
+        ]
+      },
+      {
+        "slug": "python-for-applied-data-science-ai",
+        "name": "Python for Data Science & AI: Hands-On Development",
+        "url": "https://www.coursera.org/learn/python-for-applied-data-science-ai",
+        "hours": 24.3,
+        "modules": [
+          "Python Basics",
+          "Python Data Structures",
+          "Python Programming Fundamentals",
+          "Working with Data in Python",
+          "APIs and Data Collection"
+        ]
+      },
+      {
+        "slug": "python-project-for-data-engineering",
+        "name": "Python Project for Data Engineering",
+        "url": "https://www.coursera.org/learn/python-project-for-data-engineering",
+        "hours": 10.3,
+        "modules": [
+          "Extract, Transform, Load (ETL)",
+          "Final Project",
+          "[Optional] Python Coding Practices and Packaging Concepts"
+        ]
+      },
+      {
+        "slug": "introduction-to-relational-databases",
+        "name": "Introduction to Relational Databases (RDBMS)",
+        "url": "https://www.coursera.org/learn/introduction-to-relational-databases",
+        "hours": 16.4,
+        "modules": [
+          "Relational Database Concepts",
+          "Using Relational Databases",
+          "MySQL and PostgreSQL",
+          "Final Project and Assessment"
+        ]
+      },
+      {
+        "slug": "sql-data-science",
+        "name": "Databases and SQL for Data Science with Python",
+        "url": "https://www.coursera.org/learn/sql-data-science",
+        "hours": 18.2,
+        "modules": [
+          "Getting Started with SQL",
+          "Introduction to Relational Databases and Tables",
+          "Intermediate SQL",
+          "Accessing Databases using Python",
+          "Course Assignment",
+          "Bonus Module: Advanced SQL for Data Engineers"
+        ]
+      },
+      {
+        "slug": "hands-on-introduction-to-linux-commands-and-shell-scripting",
+        "name": "Hands-on Introduction to Linux Commands and Shell Scripting",
+        "url": "https://www.coursera.org/learn/hands-on-introduction-to-linux-commands-and-shell-scripting",
+        "hours": 17.1,
+        "modules": [
+          "Introduction to Linux",
+          "Introduction to Linux Commands",
+          "Introduction to Shell Scripting",
+          "Final Project and Final Exam"
+        ]
+      },
+      {
+        "slug": "relational-database-administration",
+        "name": "Relational Database Administration (DBA)",
+        "url": "https://www.coursera.org/learn/relational-database-administration",
+        "hours": 21.4,
+        "modules": [
+          "Introduction to Database Management",
+          "Managing Databases",
+          "Monitoring and Optimization",
+          "Troubleshooting & Automation",
+          "Final Assignment and Final Exam"
+        ]
+      },
+      {
+        "slug": "etl-and-data-pipelines-shell-airflow-kafka",
+        "name": "ETL and Data Pipelines with Shell, Airflow and Kafka",
+        "url": "https://www.coursera.org/learn/etl-and-data-pipelines-shell-airflow-kafka",
+        "hours": 17.9,
+        "modules": [
+          "Data Processing Techniques",
+          "ETL & Data Pipelines: Tools and Techniques",
+          "Building Data Pipelines using Airflow",
+          "Building Streaming Pipelines using Kafka",
+          "Final Assignment"
+        ]
+      },
+      {
+        "slug": "data-warehouse-fundamentals",
+        "name": "Data Warehouse Fundamentals",
+        "url": "https://www.coursera.org/learn/data-warehouse-fundamentals",
+        "hours": 15.3,
+        "modules": [
+          "Data Warehouses, Data Marts, and Data Lakes",
+          "Designing, Modeling, and Implementing Data Warehouses",
+          "Final Assignment and Final Quiz"
+        ]
+      },
+      {
+        "slug": "bi-dashboards-with-ibm-cognos-analytics-and-google-looker",
+        "name": "BI Dashboards with IBM Cognos Analytics and Google Looker",
+        "url": "https://www.coursera.org/learn/bi-dashboards-with-ibm-cognos-analytics-and-google-looker",
+        "hours": 12.1,
+        "modules": [
+          "IBM Cognos Analytics for Data Analysis and Visualization",
+          "Data Visualizations and Dashboards with Google Looker Studio",
+          "Final Project, Final Exam, and Course Wrap-Up"
+        ]
+      },
+      {
+        "slug": "introduction-to-nosql-databases",
+        "name": "Introduction to NoSQL Databases",
+        "url": "https://www.coursera.org/learn/introduction-to-nosql-databases",
+        "hours": 18.5,
+        "modules": [
+          "Introducing NoSQL",
+          "Introducing MongoDB: An Open-Source NoSQL Database",
+          "Introducing Apache Cassandra: An Open-Source NoSQL Database",
+          "Final Project: Working with NoSQL Databases",
+          "[Optional] Introducing IBM Cloudant: A NoSQL DBaaS"
+        ]
+      },
+      {
+        "slug": "introduction-to-big-data-with-spark-hadoop",
+        "name": "Introduction to Big Data with Spark and Hadoop",
+        "url": "https://www.coursera.org/learn/introduction-to-big-data-with-spark-hadoop",
+        "hours": 19.5,
+        "modules": [
+          "What Is Big Data?",
+          "Introduction to the Hadoop Ecosystem",
+          "Apache Spark",
+          "DataFrames and Spark SQL",
+          "Development and Runtime Environment Options",
+          "Monitoring and Tuning",
+          "Final Project and Assessment"
+        ]
+      },
+      {
+        "slug": "machine-learning-with-apache-spark",
+        "name": "Machine Learning with Apache Spark",
+        "url": "https://www.coursera.org/learn/machine-learning-with-apache-spark",
+        "hours": 15.9,
+        "modules": [
+          "Get Started with Machine Learning",
+          "Machine Learning with Apache Spark",
+          "Data Engineering for Machine Learning using Apache Spark",
+          "Final Project"
+        ]
+      },
+      {
+        "slug": "data-enginering-capstone-project",
+        "name": "Data Engineering Capstone Project",
+        "url": "https://www.coursera.org/learn/data-enginering-capstone-project",
+        "hours": 17.8,
+        "modules": [
+          "Data Platform Architecture and OLTP Database",
+          "Querying Data in NoSQL Databases",
+          "Build a Data Warehouse",
+          "Data Analytics",
+          "ETL & Data Pipelines",
+          "Big Data Analytics with Spark",
+          "Final Project"
+        ]
+      },
+      {
+        "slug": "generative-ai-elevate-your-data-engineering-career",
+        "name": "Generative AI: Elevate your Data Engineering Career",
+        "url": "https://www.coursera.org/learn/generative-ai-elevate-your-data-engineering-career",
+        "hours": 13.3,
+        "modules": [
+          "Data Engineering and Generative AI",
+          "Use of Generative AI for Data Engineering",
+          "Final Project and Exam"
+        ]
+      },
+      {
+        "slug": "data-engineering-career-guide-and-interview-preparation",
+        "name": "Data Engineering Career Guide and Interview Preparation",
+        "url": "https://www.coursera.org/learn/data-engineering-career-guide-and-interview-preparation",
+        "hours": 11.3,
+        "modules": [
+          "Building a Foundation",
+          "Applying and Preparing to Interview",
+          "Interviewing",
+          "Course Wrap-up"
+        ]
+      }
+    ]
+  },
+  "meta-front-end": {
+    "url": "https://www.coursera.org/professional-certificates/meta-front-end-developer",
+    "courses": [
+      {
+        "slug": "introduction-to-front-end-development",
+        "name": "Introduction to Front-End Development",
+        "url": "https://www.coursera.org/learn/introduction-to-front-end-development",
+        "hours": 18.8,
+        "modules": [
+          "Get started with web development",
+          "Introduction to HTML and CSS",
+          "UI Frameworks",
+          "End-of-Course Graded Assessment"
+        ]
+      },
+      {
+        "slug": "programming-with-javascript",
+        "name": "Programming with JavaScript",
+        "url": "https://www.coursera.org/learn/programming-with-javascript",
+        "hours": 47.8,
+        "modules": [
+          "Introduction to Javascript",
+          "The Building Blocks of a Program",
+          "Programming Paradigms",
+          "Testing",
+          "End-of-Course Graded Assessment"
+        ]
+      },
+      {
+        "slug": "introduction-to-version-control",
+        "name": "Version Control",
+        "url": "https://www.coursera.org/learn/introduction-to-version-control",
+        "hours": 15.7,
+        "modules": [
+          "Software collaboration",
+          "Command Line",
+          "Working with Git",
+          "Graded Assessment"
+        ]
+      },
+      {
+        "slug": "html-and-css-in-depth",
+        "name": "HTML and CSS in depth",
+        "url": "https://www.coursera.org/learn/html-and-css-in-depth",
+        "hours": 28.9,
+        "modules": [
+          "HTML in depth",
+          "Interactive CSS",
+          "Graded Assessment"
+        ]
+      },
+      {
+        "slug": "react-basics",
+        "name": "React Basics",
+        "url": "https://www.coursera.org/learn/react-basics",
+        "hours": 29.7,
+        "modules": [
+          "React Components",
+          "Data and State",
+          "Navigation, Updating and Assets in React.js",
+          "Your first React app"
+        ]
+      },
+      {
+        "slug": "advanced-react",
+        "name": "Advanced React",
+        "url": "https://www.coursera.org/learn/advanced-react",
+        "hours": 26.3,
+        "modules": [
+          "Components",
+          "React Hooks and Custom Hooks",
+          "JSX and testing",
+          "Final project"
+        ]
+      },
+      {
+        "slug": "principles-of-ux-ui-design",
+        "name": "Principles of UX/UI Design",
+        "url": "https://www.coursera.org/learn/principles-of-ux-ui-design",
+        "hours": 20.7,
+        "modules": [
+          "Introduction to UX and UI Design",
+          "Evaluating Interactive Design",
+          "Applied Design Fundamentals",
+          "Designing your UI",
+          "Course Summary and Final Assessment"
+        ]
+      },
+      {
+        "slug": "meta-front-end-developer-capstone",
+        "name": "Front-End Developer Capstone",
+        "url": "https://www.coursera.org/learn/meta-front-end-developer-capstone",
+        "hours": 27.3,
+        "modules": [
+          "Starting the project",
+          "Project foundations",
+          "Project functionality",
+          "Project Assessment"
+        ]
+      },
+      {
+        "slug": "coding-interview-preparation",
+        "name": "Coding Interview Preparation",
+        "url": "https://www.coursera.org/learn/coding-interview-preparation",
+        "hours": 11.5,
+        "modules": [
+          "Introduction to the coding interview",
+          "Introduction to Data Structures",
+          "Introduction to Algorithms",
+          "Final project"
+        ]
+      }
+    ]
+  },
+  "ibm-full-stack": {
+    "url": "https://www.coursera.org/professional-certificates/ibm-full-stack-cloud-developer",
+    "courses": [
+      {
+        "slug": "introduction-to-software-engineering",
+        "name": "Introduction to Software Engineering",
+        "url": "https://www.coursera.org/learn/introduction-to-software-engineering",
+        "hours": 14.5,
+        "modules": [
+          "The Software Development Lifecycle",
+          "Introduction to Software Development",
+          "Basics of Programming",
+          "Software Architecture, Design, and Patterns",
+          "Job Opportunities and Skillsets in Software Engineering",
+          "Final Quiz and Final Project"
+        ]
+      },
+      {
+        "slug": "introduction-to-cloud",
+        "name": "Introduction to Cloud Computing",
+        "url": "https://www.coursera.org/learn/introduction-to-cloud",
+        "hours": 12.3,
+        "modules": [
+          "Overview of Cloud Computing",
+          "Cloud Computing Models",
+          "Components of Cloud Computing",
+          "Emergent Trends and Practices",
+          "Cloud Security, Monitoring, Case Studies, Jobs",
+          "Final Project and Assignment"
+        ]
+      },
+      {
+        "slug": "introduction-html-css-javascript",
+        "name": "Introduction to HTML, CSS, & JavaScript",
+        "url": "https://www.coursera.org/learn/introduction-html-css-javascript",
+        "hours": 14.7,
+        "modules": [
+          "HTML Overview",
+          "CSS Overview & HTML5 Elements",
+          "JavaScript Programming for Web Applications",
+          "Final Project"
+        ]
+      },
+      {
+        "slug": "getting-started-with-git-and-github",
+        "name": "Getting Started with Git and GitHub",
+        "url": "https://www.coursera.org/learn/getting-started-with-git-and-github",
+        "hours": 10.5,
+        "modules": [
+          "Git and GitHub Fundamentals",
+          "Git Commands and Managing GitHub Projects",
+          "Final Project and Assessment",
+          "[Optional] Working with GitHub from Your Windows Desktop"
+        ]
+      },
+      {
+        "slug": "developing-frontend-apps-with-react",
+        "name": "Developing Front-End Apps with React",
+        "url": "https://www.coursera.org/learn/developing-frontend-apps-with-react",
+        "hours": 15.8,
+        "modules": [
+          "Introduction to React and Class Components",
+          "Understanding Function Components with Array and DOM Manipulation",
+          "In-depth Understanding of Advanced React Functionality",
+          "Practice, Final Project, and Submission and Evaluation"
+        ]
+      },
+      {
+        "slug": "developing-backend-apps-with-nodejs-and-express",
+        "name": "Developing Back-End Apps with Node.js and Express",
+        "url": "https://www.coursera.org/learn/developing-backend-apps-with-nodejs-and-express",
+        "hours": 13.7,
+        "modules": [
+          "Introduction to Server-Side JavaScript",
+          "Asynchronous I/O with callback programming",
+          "Express Web Application Framework",
+          "Final Project"
+        ]
+      },
+      {
+        "slug": "python-for-applied-data-science-ai",
+        "name": "Python for Data Science & AI: Hands-On Development",
+        "url": "https://www.coursera.org/learn/python-for-applied-data-science-ai",
+        "hours": 24.3,
+        "modules": [
+          "Python Basics",
+          "Python Data Structures",
+          "Python Programming Fundamentals",
+          "Working with Data in Python",
+          "APIs and Data Collection"
+        ]
+      },
+      {
+        "slug": "python-project-for-ai-application-development",
+        "name": "Build & Deploy AI Applications with Python & Flask",
+        "url": "https://www.coursera.org/learn/python-project-for-ai-application-development",
+        "hours": 12.2,
+        "modules": [
+          "Python Coding Practices and Packaging Concepts",
+          "Web App Deployment using Flask",
+          "Creating and Deploying an AI Application with Flask"
+        ]
+      },
+      {
+        "slug": "developing-applications-with-sql-databases-and-django",
+        "name": "Django Application Development with SQL and Databases",
+        "url": "https://www.coursera.org/learn/developing-applications-with-sql-databases-and-django",
+        "hours": 15.2,
+        "modules": [
+          "Getting Started with SQL & Relational Databases",
+          "ORM: Bridging the Gap Between the Real World and Relational Model",
+          "Full-stack Django Development",
+          "Consolidate and Deploy Your Django App",
+          "Final Project: Enhance Online Course App with New Features"
+        ]
+      },
+      {
+        "slug": "ibm-containers-docker-kubernetes-openshift",
+        "name": "Introduction to Containers w/ Docker, Kubernetes & OpenShift",
+        "url": "https://www.coursera.org/learn/ibm-containers-docker-kubernetes-openshift",
+        "hours": 17.3,
+        "modules": [
+          "Containers and Containerization",
+          "Kubernetes Basics",
+          "Managing Applications with Kubernetes",
+          "The Kubernetes Ecosystem: OpenShift, Istio, etc.",
+          "Final Assignment"
+        ]
+      },
+      {
+        "slug": "applications-development-microservices-serverless-openshift",
+        "name": "Application Development using Microservices and Serverless",
+        "url": "https://www.coursera.org/learn/applications-development-microservices-serverless-openshift",
+        "hours": 16.3,
+        "modules": [
+          "Introduction to Microservices",
+          "Web API Essentials: REST API and GraphQL",
+          "Serverless Overview",
+          "Create and Deploy Microservices using Serverless",
+          "Final Project",
+          "Optional: OpenShift Essentials/Working with OpenShift and Istio"
+        ]
+      },
+      {
+        "slug": "ibm-cloud-native-full-stack-development-capstone",
+        "name": "Full Stack Application Development Capstone Project",
+        "url": "https://www.coursera.org/learn/ibm-cloud-native-full-stack-development-capstone",
+        "hours": 17.5,
+        "modules": [
+          "Application - Static Pages",
+          "Application - User Management",
+          "Back End Services",
+          "Application - Dynamic Pages",
+          "CI/CD, Containerize & Deploy to Kubernetes",
+          "Share Your Project",
+          "Enhancement of Car Dealership Portal"
+        ]
+      },
+      {
+        "slug": "full-stack-software-developer-assessment",
+        "name": "Full Stack Software Developer Assessment",
+        "url": "https://www.coursera.org/learn/full-stack-software-developer-assessment",
+        "hours": 6.7,
+        "modules": [
+          "Review and Exam Preparation",
+          "Assessment for Application Cloud Developer"
+        ]
+      },
+      {
+        "slug": "generative-ai-elevate-software-development-career",
+        "name": "Generative AI: Elevate your Software Development Career",
+        "url": "https://www.coursera.org/learn/generative-ai-elevate-software-development-career",
+        "hours": 23.4,
+        "modules": [
+          "Generative AI Basics for Software Development",
+          "Generative AI for Software Architecture and Code Generation",
+          "Generative AI for Software Development Workflows and Its Considerations",
+          "Agentic AI and Vibe Coding",
+          "Final Project"
+        ]
+      },
+      {
+        "slug": "software-developer-career-guide-and-interview-preparation",
+        "name": "Software Developer Career Guide and Interview Preparation",
+        "url": "https://www.coursera.org/learn/software-developer-career-guide-and-interview-preparation",
+        "hours": 11.4,
+        "modules": [
+          "Building a Foundation",
+          "Applying and Preparing for an Interview",
+          "Interviewing"
+        ]
+      }
+    ]
+  },
+  "meta-android": {
+    "url": "https://www.coursera.org/professional-certificates/meta-android-developer",
+    "courses": [
+      {
+        "slug": "introduction-to-android-mobile-application-development",
+        "name": "Introduction to Android Mobile Application Development",
+        "url": "https://www.coursera.org/learn/introduction-to-android-mobile-application-development",
+        "hours": 11.6,
+        "modules": [
+          "Introduction to Mobile Application Development",
+          "Emulation and Development",
+          "Building the app"
+        ]
+      },
+      {
+        "slug": "introduction-to-version-control",
+        "name": "Version Control",
+        "url": "https://www.coursera.org/learn/introduction-to-version-control",
+        "hours": 15.7,
+        "modules": [
+          "Software collaboration",
+          "Command Line",
+          "Working with Git",
+          "Graded Assessment"
+        ]
+      },
+      {
+        "slug": "meta-programming-fundamentals-kotlin",
+        "name": "Programming Fundamentals in Kotlin",
+        "url": "https://www.coursera.org/learn/meta-programming-fundamentals-kotlin",
+        "hours": 24.7,
+        "modules": [
+          "Introduction to Programming in Kotlin",
+          "Functions, classes and objects",
+          "Advanced classes, nullability and collections",
+          "Graded assessment"
+        ]
+      },
+      {
+        "slug": "principles-of-ux-ui-design",
+        "name": "Principles of UX/UI Design",
+        "url": "https://www.coursera.org/learn/principles-of-ux-ui-design",
+        "hours": 20.7,
+        "modules": [
+          "Introduction to UX and UI Design",
+          "Evaluating Interactive Design",
+          "Applied Design Fundamentals",
+          "Designing your UI",
+          "Course Summary and Final Assessment"
+        ]
+      },
+      {
+        "slug": "create-the-user-interface-android-studio",
+        "name": "Create the User Interface in Android Studio",
+        "url": "https://www.coursera.org/learn/create-the-user-interface-android-studio",
+        "hours": 35.6,
+        "modules": [
+          "Basic UI creation in Android",
+          "Building UI with Jetpack Compose",
+          "Advanced UI with Jetpack Compose",
+          "UI Styling",
+          "Final Project"
+        ]
+      },
+      {
+        "slug": "advanced-programming-in-kotlin",
+        "name": "Advanced Programming in Kotlin",
+        "url": "https://www.coursera.org/learn/advanced-programming-in-kotlin",
+        "hours": 19.7,
+        "modules": [
+          "Kotlin and Android",
+          "Advanced Object-Oriented Features",
+          "Functional Programming",
+          "Final Project"
+        ]
+      },
+      {
+        "slug": "working-with-data-in-android",
+        "name": "Working with Data in Android",
+        "url": "https://www.coursera.org/learn/working-with-data-in-android",
+        "hours": 27.2,
+        "modules": [
+          "Introduction to REST APIs",
+          "Interacting with REST APIs in Android",
+          "Introduction to Databases & SQL",
+          "SQL Data in Android",
+          "Final Project"
+        ]
+      },
+      {
+        "slug": "mobile-development-and-javascript",
+        "name": "Mobile Development and JavaScript",
+        "url": "https://www.coursera.org/learn/mobile-development-and-javascript",
+        "hours": 45.3,
+        "modules": [
+          "Introduction to JavaScript",
+          "The Building Blocks of a Program",
+          "Programming Paradigms",
+          "Testing and Compatibility",
+          "Final Project"
+        ]
+      },
+      {
+        "slug": "react-basics",
+        "name": "React Basics",
+        "url": "https://www.coursera.org/learn/react-basics",
+        "hours": 29.7,
+        "modules": [
+          "React Components",
+          "Data and State",
+          "Navigation, Updating and Assets in React.js",
+          "Your first React app"
+        ]
+      },
+      {
+        "slug": "react-native-course",
+        "name": "React Native",
+        "url": "https://www.coursera.org/learn/react-native-course",
+        "hours": 38.1,
+        "modules": [
+          "Introduction to React Native",
+          "Lists and Text Input in React Native",
+          "Pressable, Images and Hooks in React Native",
+          "React Navigation",
+          "Final project assessment"
+        ]
+      },
+      {
+        "slug": "android-app-capstone",
+        "name": "Android App Capstone",
+        "url": "https://www.coursera.org/learn/android-app-capstone",
+        "hours": 14.9,
+        "modules": [
+          "Starting the Project",
+          "Project Functionality",
+          "Project Assessment"
+        ]
+      },
+      {
+        "slug": "coding-interview-preparation",
+        "name": "Coding Interview Preparation",
+        "url": "https://www.coursera.org/learn/coding-interview-preparation",
+        "hours": 11.5,
+        "modules": [
+          "Introduction to the coding interview",
+          "Introduction to Data Structures",
+          "Introduction to Algorithms",
+          "Final project"
+        ]
+      }
+    ]
+  },
+  "google-data-analytics": {
+    "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+    "courses": [
+      {
+        "slug": "foundations-data",
+        "name": "Foundations: Data, Data, Everywhere",
+        "url": "https://www.coursera.org/learn/foundations-data",
+        "hours": 12.7,
+        "modules": [
+          "Introducing data analytics and analytical thinking",
+          "The wonderful world of data",
+          "Set up your data analytics toolbox",
+          "Become a fair and impactful data professional"
+        ]
+      },
+      {
+        "slug": "ask-questions-make-decisions",
+        "name": "Ask Questions to Make Data-Driven Decisions",
+        "url": "https://www.coursera.org/learn/ask-questions-make-decisions",
+        "hours": 15.3,
+        "modules": [
+          "Ask effective questions",
+          "Make data-driven decisions",
+          "Spreadsheet magic",
+          "Always remember the stakeholder"
+        ]
+      },
+      {
+        "slug": "data-preparation",
+        "name": "Prepare Data for Exploration",
+        "url": "https://www.coursera.org/learn/data-preparation",
+        "hours": 18.6,
+        "modules": [
+          "Data types and structures",
+          "Data responsibility",
+          "Database essentials",
+          "Organize and protect data",
+          "Engage in the data community"
+        ]
+      },
+      {
+        "slug": "process-data",
+        "name": "Process Data from Dirty to Clean",
+        "url": "https://www.coursera.org/learn/process-data",
+        "hours": 16.4,
+        "modules": [
+          "The importance of integrity",
+          "Clean data for more accurate insights",
+          "Data cleaning with SQL",
+          "Verify and report on cleaning results",
+          "Add data to your resume",
+          "Course wrap-up"
+        ]
+      },
+      {
+        "slug": "analyze-data",
+        "name": "Analyze Data to Answer Questions",
+        "url": "https://www.coursera.org/learn/analyze-data",
+        "hours": 24.9,
+        "modules": [
+          "Organize data for more effective analysis",
+          "Format and adjust data",
+          "Aggregate data for analysis",
+          "Perform data calculations"
+        ]
+      },
+      {
+        "slug": "visualize-data",
+        "name": "Share Data Through the Art of Visualization",
+        "url": "https://www.coursera.org/learn/visualize-data",
+        "hours": 18.6,
+        "modules": [
+          "Visualize data",
+          "Create data visualizations with Tableau",
+          "Craft data stories",
+          "Develop presentations and slideshows"
+        ]
+      },
+      {
+        "slug": "introduction-to-data-analysis-using-python",
+        "name": "Introduction to Data Analysis Using Python",
+        "url": "https://www.coursera.org/learn/introduction-to-data-analysis-using-python",
+        "hours": 27.1,
+        "modules": [
+          "Hello, Python!",
+          "Functions and conditional statements",
+          "Loops and strings",
+          "Data structures in Python"
+        ]
+      },
+      {
+        "slug": "google-data-analytics-capstone",
+        "name": "Google Data Analytics Capstone: Complete a Case Study",
+        "url": "https://www.coursera.org/learn/google-data-analytics-capstone",
+        "hours": 10.7,
+        "modules": [
+          "Learn about capstone basics",
+          "Optional: Build your portfolio",
+          "Optional: Use your portfolio",
+          "Put your certificate to work"
+        ]
+      },
+      {
+        "slug": "accelerate-your-job-search-with-ai",
+        "name": "Accelerate Your Job Search with AI",
+        "url": "https://www.coursera.org/learn/accelerate-your-job-search-with-ai",
+        "hours": 6.0,
+        "modules": [
+          "Uncover Your Transferable Skills with AI",
+          "Plan Your Job Search with AI",
+          "Manage Your Job Applications with AI",
+          "Prepare and Practice for Interviews with AI"
+        ]
+      }
+    ]
+  },
+  "ibm-data-science": {
+    "url": "https://www.coursera.org/professional-certificates/ibm-data-science",
+    "courses": [
+      {
+        "slug": "what-is-datascience",
+        "name": "Data Science Foundations: Tools, Careers & Real-World Applications",
+        "url": "https://www.coursera.org/learn/what-is-datascience",
+        "hours": 11.9,
+        "modules": [
+          "Defining Data Science and What Data Scientists Do",
+          "Data Science Topics",
+          "Applications and Careers in Data Science",
+          "Data literacy for Data Science (Optional)"
+        ]
+      },
+      {
+        "slug": "open-source-tools-for-data-science",
+        "name": "Essential Tools for Data Scientists: Git, Jupyter & More",
+        "url": "https://www.coursera.org/learn/open-source-tools-for-data-science",
+        "hours": 16.3,
+        "modules": [
+          "Overview of Data Science Tools",
+          "Languages of Data Science",
+          "Packages, APIs, Data Sets, and Models",
+          "Jupyter Notebooks and JupyterLab",
+          "RStudio & GitHub",
+          "Final Project and Submission"
+        ]
+      },
+      {
+        "slug": "data-science-methodology",
+        "name": "Data Science Methodology: Apply the Framework in Real Projects",
+        "url": "https://www.coursera.org/learn/data-science-methodology",
+        "hours": 8.8,
+        "modules": [
+          "From Problem to Approach and From Requirements to Collection",
+          "From Understanding to Preparation and From Modeling to Evaluation",
+          "From Deployment to Feedback and Final Evaluation",
+          "Final Project and Assessment"
+        ]
+      },
+      {
+        "slug": "python-for-applied-data-science-ai",
+        "name": "Python for Data Science & AI: Hands-On Development",
+        "url": "https://www.coursera.org/learn/python-for-applied-data-science-ai",
+        "hours": 24.3,
+        "modules": [
+          "Python Basics",
+          "Python Data Structures",
+          "Python Programming Fundamentals",
+          "Working with Data in Python",
+          "APIs and Data Collection"
+        ]
+      },
+      {
+        "slug": "python-project-for-data-science",
+        "name": "Python Project for Data Science",
+        "url": "https://www.coursera.org/learn/python-project-for-data-science",
+        "hours": 7.3,
+        "modules": [
+          "Crowdsourcing Short squeeze Dashboard",
+          "Final Project"
+        ]
+      },
+      {
+        "slug": "sql-data-science",
+        "name": "Databases and SQL for Data Science with Python",
+        "url": "https://www.coursera.org/learn/sql-data-science",
+        "hours": 18.2,
+        "modules": [
+          "Getting Started with SQL",
+          "Introduction to Relational Databases and Tables",
+          "Intermediate SQL",
+          "Accessing Databases using Python",
+          "Course Assignment",
+          "Bonus Module: Advanced SQL for Data Engineers"
+        ]
+      },
+      {
+        "slug": "data-analysis-with-python",
+        "name": "Data Analysis with Python: From Raw Data to Insights",
+        "url": "https://www.coursera.org/learn/data-analysis-with-python",
+        "hours": 16.0,
+        "modules": [
+          "Importing Data Sets",
+          "Data Wrangling",
+          "Exploratory Data Analysis",
+          "Model Development",
+          "Model Evaluation and Refinement",
+          "Final Assignment"
+        ]
+      },
+      {
+        "slug": "python-for-data-visualization",
+        "name": "Data Visualization with Python: Hands-On Projects",
+        "url": "https://www.coursera.org/learn/python-for-data-visualization",
+        "hours": 18.6,
+        "modules": [
+          "Introduction to Data Visualization Tools",
+          "Basic and Specialized Visualization Tools",
+          "Advanced Visualizations and Geospatial Data",
+          "Creating Dashboards with Plotly and Dash",
+          "Final Project and Exam"
+        ]
+      },
+      {
+        "slug": "machine-learning-with-python",
+        "name": "Machine Learning with Python: Build Real-World ML Models",
+        "url": "https://www.coursera.org/learn/machine-learning-with-python",
+        "hours": 20.4,
+        "modules": [
+          "Introduction to Machine Learning",
+          "Linear and Logistic Regression",
+          "Building Supervised Learning Models",
+          "Building Unsupervised Learning Models",
+          "Evaluating and Validating Machine Learning Models",
+          "Final Project and Exam"
+        ]
+      },
+      {
+        "slug": "applied-data-science-capstone",
+        "name": "Applied Data Science Capstone",
+        "url": "https://www.coursera.org/learn/applied-data-science-capstone",
+        "hours": 14.1,
+        "modules": [
+          "Introduction",
+          "Exploratory Data Analysis (EDA)",
+          "Interactive Visual Analytics and Dashboard",
+          "Predictive Analysis (Classification)",
+          "Present Your Data-Driven Insights"
+        ]
+      },
+      {
+        "slug": "generative-ai-elevate-your-data-science-career",
+        "name": "Generative AI: Elevate Your Data Science Career",
+        "url": "https://www.coursera.org/learn/generative-ai-elevate-your-data-science-career",
+        "hours": 15.0,
+        "modules": [
+          "Data Science and Generative AI",
+          "Use of Generative AI for Data Science",
+          "Final Project and Exam"
+        ]
+      },
+      {
+        "slug": "career-guide-and-interview-prep-for-data-science-pc",
+        "name": "Data Scientist Career Guide and Interview Preparation",
+        "url": "https://www.coursera.org/learn/career-guide-and-interview-prep-for-data-science-pc",
+        "hours": 9.2,
+        "modules": [
+          "Building a Foundation",
+          "Applying and Preparing to Interview",
+          "Interviewing"
+        ]
+      }
+    ]
+  },
+  "ibm-devops": {
+    "url": "https://www.coursera.org/professional-certificates/devops-and-software-engineering",
+    "courses": [
+      {
+        "slug": "intro-to-devops",
+        "name": "Introduction to DevOps",
+        "url": "https://www.coursera.org/learn/intro-to-devops",
+        "hours": 9.1,
+        "modules": [
+          "Overview of DevOps",
+          "Thinking DevOps",
+          "Working DevOps",
+          "Organizing for DevOps",
+          "Measuring DevOps",
+          "Case Studies and Final Exam"
+        ]
+      },
+      {
+        "slug": "introduction-to-cloud",
+        "name": "Introduction to Cloud Computing",
+        "url": "https://www.coursera.org/learn/introduction-to-cloud",
+        "hours": 12.3,
+        "modules": [
+          "Overview of Cloud Computing",
+          "Cloud Computing Models",
+          "Components of Cloud Computing",
+          "Emergent Trends and Practices",
+          "Cloud Security, Monitoring, Case Studies, Jobs",
+          "Final Project and Assignment"
+        ]
+      },
+      {
+        "slug": "agile-development-and-scrum",
+        "name": "Introduction to Agile Development and Scrum",
+        "url": "https://www.coursera.org/learn/agile-development-and-scrum",
+        "hours": 12.4,
+        "modules": [
+          "Introduction to Agile and Scrum",
+          "Agile Planning",
+          "Daily Execution",
+          "Final Project - Create an Agile Plan with ZenHub or Github Projects"
+        ]
+      },
+      {
+        "slug": "introduction-to-software-engineering",
+        "name": "Introduction to Software Engineering",
+        "url": "https://www.coursera.org/learn/introduction-to-software-engineering",
+        "hours": 14.5,
+        "modules": [
+          "The Software Development Lifecycle",
+          "Introduction to Software Development",
+          "Basics of Programming",
+          "Software Architecture, Design, and Patterns",
+          "Job Opportunities and Skillsets in Software Engineering",
+          "Final Quiz and Final Project"
+        ]
+      },
+      {
+        "slug": "getting-started-with-git-and-github",
+        "name": "Getting Started with Git and GitHub",
+        "url": "https://www.coursera.org/learn/getting-started-with-git-and-github",
+        "hours": 10.5,
+        "modules": [
+          "Git and GitHub Fundamentals",
+          "Git Commands and Managing GitHub Projects",
+          "Final Project and Assessment",
+          "[Optional] Working with GitHub from Your Windows Desktop"
+        ]
+      },
+      {
+        "slug": "hands-on-introduction-to-linux-commands-and-shell-scripting",
+        "name": "Hands-on Introduction to Linux Commands and Shell Scripting",
+        "url": "https://www.coursera.org/learn/hands-on-introduction-to-linux-commands-and-shell-scripting",
+        "hours": 17.1,
+        "modules": [
+          "Introduction to Linux",
+          "Introduction to Linux Commands",
+          "Introduction to Shell Scripting",
+          "Final Project and Final Exam"
+        ]
+      },
+      {
+        "slug": "python-for-applied-data-science-ai",
+        "name": "Python for Data Science & AI: Hands-On Development",
+        "url": "https://www.coursera.org/learn/python-for-applied-data-science-ai",
+        "hours": 24.3,
+        "modules": [
+          "Python Basics",
+          "Python Data Structures",
+          "Python Programming Fundamentals",
+          "Working with Data in Python",
+          "APIs and Data Collection"
+        ]
+      },
+      {
+        "slug": "python-project-for-ai-application-development",
+        "name": "Build & Deploy AI Applications with Python & Flask",
+        "url": "https://www.coursera.org/learn/python-project-for-ai-application-development",
+        "hours": 12.2,
+        "modules": [
+          "Python Coding Practices and Packaging Concepts",
+          "Web App Deployment using Flask",
+          "Creating and Deploying an AI Application with Flask"
+        ]
+      },
+      {
+        "slug": "ibm-containers-docker-kubernetes-openshift",
+        "name": "Introduction to Containers w/ Docker, Kubernetes & OpenShift",
+        "url": "https://www.coursera.org/learn/ibm-containers-docker-kubernetes-openshift",
+        "hours": 17.3,
+        "modules": [
+          "Containers and Containerization",
+          "Kubernetes Basics",
+          "Managing Applications with Kubernetes",
+          "The Kubernetes Ecosystem: OpenShift, Istio, etc.",
+          "Final Assignment"
+        ]
+      },
+      {
+        "slug": "applications-development-microservices-serverless-openshift",
+        "name": "Application Development using Microservices and Serverless",
+        "url": "https://www.coursera.org/learn/applications-development-microservices-serverless-openshift",
+        "hours": 16.3,
+        "modules": [
+          "Introduction to Microservices",
+          "Web API Essentials: REST API and GraphQL",
+          "Serverless Overview",
+          "Create and Deploy Microservices using Serverless",
+          "Final Project",
+          "Optional: OpenShift Essentials/Working with OpenShift and Istio"
+        ]
+      },
+      {
+        "slug": "test-and-behavior-driven-development-tdd-bdd",
+        "name": "Introduction to Test and Behavior Driven Development",
+        "url": "https://www.coursera.org/learn/test-and-behavior-driven-development-tdd-bdd",
+        "hours": 21.0,
+        "modules": [
+          "Introduction to Software Testing",
+          "Test Driven Development",
+          "Advanced Methods for Test Driven Development",
+          "Behavior Driven Development",
+          "Running Behave for Behavior Driven Development",
+          "Final Project and Final Exam"
+        ]
+      },
+      {
+        "slug": "continuous-integration-and-continuous-delivery-ci-cd",
+        "name": "Continuous Integration and Continuous Delivery (CI/CD)",
+        "url": "https://www.coursera.org/learn/continuous-integration-and-continuous-delivery-ci-cd",
+        "hours": 15.1,
+        "modules": [
+          "Introduction to CI/CD",
+          "Continuous Integration (CI)",
+          "Continuous Delivery (CD)",
+          "DevOps and GitOps with OpenShift",
+          "Final Exam and Final Project"
+        ]
+      },
+      {
+        "slug": "application-security-for-developers-devops",
+        "name": "Application Security for Developers and DevOps Professionals",
+        "url": "https://www.coursera.org/learn/application-security-for-developers-devops",
+        "hours": 17.4,
+        "modules": [
+          "Introduction to Security for Application Development",
+          "Security Testing and Mitigation Strategies",
+          "OWASP Application Security Risks",
+          "Security Best Practices , Final Project, and Assessment"
+        ]
+      },
+      {
+        "slug": "monitoring-and-observability-for-development-and-devops",
+        "name": "Monitoring and Observability for Development and DevOps",
+        "url": "https://www.coursera.org/learn/monitoring-and-observability-for-development-and-devops",
+        "hours": 16.3,
+        "modules": [
+          "Introduction to Monitoring for Applications",
+          "Monitoring Systems and Techniques",
+          "Methodologies and Tools in Logging",
+          "Observability and Concepts",
+          "Final Project and Assessment"
+        ]
+      },
+      {
+        "slug": "devops-capstone-project",
+        "name": "DevOps Capstone Project",
+        "url": "https://www.coursera.org/learn/devops-capstone-project",
+        "hours": 19.6,
+        "modules": [
+          "Create and Execute Sprint Plans",
+          "Develop a RESTful Service Using Test Driven Development (TDD)",
+          "Add Continuous Integration (CI) and Security to a Repository",
+          "Deploy Your Application to Kubernetes",
+          "Build an Automated CD DevOps Pipeline",
+          "Final Submission and Evaluation",
+          "Final Exam"
+        ]
+      }
+    ]
+  },
+  "google-cybersecurity": {
+    "url": "https://www.coursera.org/professional-certificates/google-cybersecurity",
+    "courses": [
+      {
+        "slug": "foundations-of-cybersecurity",
+        "name": "Foundations of Cybersecurity",
+        "url": "https://www.coursera.org/learn/foundations-of-cybersecurity",
+        "hours": 10.1,
+        "modules": [
+          "Welcome to the exciting world of cybersecurity",
+          "The evolution of cybersecurity",
+          "Protect against threats, risks, and vulnerabilities",
+          "Cybersecurity tools and programming languages"
+        ]
+      },
+      {
+        "slug": "manage-security-risks",
+        "name": "Play It Safe: Manage Security Risks",
+        "url": "https://www.coursera.org/learn/manage-security-risks",
+        "hours": 9.0,
+        "modules": [
+          "Security domains",
+          "Security frameworks and controls",
+          "Introduction to cybersecurity tools",
+          "Use playbooks to respond to incidents"
+        ]
+      },
+      {
+        "slug": "networks-and-network-security",
+        "name": "Connect and Protect: Networks and Network Security",
+        "url": "https://www.coursera.org/learn/networks-and-network-security",
+        "hours": 11.6,
+        "modules": [
+          "Network architecture",
+          "Network operations",
+          "Secure against network intrusions",
+          "Security hardening"
+        ]
+      },
+      {
+        "slug": "linux-and-sql",
+        "name": "Tools of the Trade: Linux and SQL",
+        "url": "https://www.coursera.org/learn/linux-and-sql",
+        "hours": 23.2,
+        "modules": [
+          "Introduction to operating systems",
+          "The Linux operating system",
+          "Linux commands in the Bash shell",
+          "Databases and SQL"
+        ]
+      },
+      {
+        "slug": "assets-threats-and-vulnerabilities",
+        "name": "Assets, Threats, and Vulnerabilities",
+        "url": "https://www.coursera.org/learn/assets-threats-and-vulnerabilities",
+        "hours": 19.0,
+        "modules": [
+          "Introduction to asset security",
+          "Protect organizational assets",
+          "Vulnerabilities in systems",
+          "Threats to asset security"
+        ]
+      },
+      {
+        "slug": "detection-and-response",
+        "name": "Sound the Alarm: Detection and Response",
+        "url": "https://www.coursera.org/learn/detection-and-response",
+        "hours": 17.2,
+        "modules": [
+          "Introduction to detection and incident response",
+          "Network monitoring and analysis",
+          "Incident investigation and response",
+          "Network traffic and logs using IDS and SIEM tools"
+        ]
+      },
+      {
+        "slug": "automate-cybersecurity-tasks-with-python",
+        "name": "Automate Cybersecurity Tasks with Python",
+        "url": "https://www.coursera.org/learn/automate-cybersecurity-tasks-with-python",
+        "hours": 24.6,
+        "modules": [
+          "Introduction to Python",
+          "Write effective Python code",
+          "Work with strings and lists",
+          "Python in practice"
+        ]
+      },
+      {
+        "slug": "prepare-for-cybersecurity-jobs",
+        "name": "Put It to Work: Prepare for Cybersecurity Jobs",
+        "url": "https://www.coursera.org/learn/prepare-for-cybersecurity-jobs",
+        "hours": 12.8,
+        "modules": [
+          "Protect data and communicate incidents",
+          "Escalate incidents",
+          "Communicate effectively to influence stakeholders",
+          "Engage with the cybersecurity community",
+          "AI in Cybersecurity",
+          "Put your Google Cybersecurity Certificate to work"
+        ]
+      },
+      {
+        "slug": "accelerate-your-job-search-with-ai",
+        "name": "Accelerate Your Job Search with AI",
+        "url": "https://www.coursera.org/learn/accelerate-your-job-search-with-ai",
+        "hours": 6.0,
+        "modules": [
+          "Uncover Your Transferable Skills with AI",
+          "Plan Your Job Search with AI",
+          "Manage Your Job Applications with AI",
+          "Prepare and Practice for Interviews with AI"
+        ]
+      }
+    ]
+  },
+  "software-testing-automation": {
+    "url": "https://www.coursera.org/specializations/software-testing-automation",
+    "courses": [
+      {
+        "slug": "introduction-software-testing",
+        "name": "Introduction to Software Testing",
+        "url": "https://www.coursera.org/learn/introduction-software-testing",
+        "hours": 30.0,
+        "modules": [
+          "Introduction",
+          "Testing Foundations",
+          "Testing in the Software Development Lifecycle",
+          "Writing Good Unit Tests"
+        ]
+      },
+      {
+        "slug": "black-box-white-box-testing",
+        "name": "Black-box and White-box Testing",
+        "url": "https://www.coursera.org/learn/black-box-white-box-testing",
+        "hours": 26.0,
+        "modules": [
+          "Module 1: Introduction",
+          "Module 2: Black and White-box Techniques",
+          "Module 3: Requirements-Based Testing",
+          "Performing Black and White Box Testing with Cucumber"
+        ]
+      },
+      {
+        "slug": "automated-analysis",
+        "name": "Introduction to Automated Analysis",
+        "url": "https://www.coursera.org/learn/automated-analysis",
+        "hours": 19.4,
+        "modules": [
+          "Introduction to Automated Analysis",
+          "Automated Test Generation",
+          "Static Analysis",
+          "Effective Automated Verification"
+        ]
+      },
+      {
+        "slug": "web-mobile-testing",
+        "name": "Web and Mobile Testing with Selenium",
+        "url": "https://www.coursera.org/learn/web-mobile-testing",
+        "hours": 20.3,
+        "modules": [
+          "Introduction to Web and Mobile Testing",
+          "Functional Web Testing",
+          "Non-functional Web Testing",
+          "Mobile Testing"
+        ]
+      }
+    ]
+  },
+  "google-business-intelligence": {
+    "url": "https://www.coursera.org/professional-certificates/google-business-intelligence",
+    "courses": [
+      {
+        "slug": "foundations-of-business-intelligence",
+        "name": "Foundations of Business Intelligence",
+        "url": "https://www.coursera.org/learn/foundations-of-business-intelligence",
+        "hours": 14.3,
+        "modules": [
+          "Data-driven results through business intelligence",
+          "Business intelligence tools and techniques",
+          "Context is crucial for purposeful insights",
+          "Course 1 end-of-course project"
+        ]
+      },
+      {
+        "slug": "the-path-to-insights-data-models-and-pipelines",
+        "name": "The Path to Insights: Data Models and Pipelines",
+        "url": "https://www.coursera.org/learn/the-path-to-insights-data-models-and-pipelines",
+        "hours": 16.9,
+        "modules": [
+          "Data models and pipelines",
+          "Dynamic database design",
+          "Optimize ETL processes",
+          "Course 2 end-of-course project"
+        ]
+      },
+      {
+        "slug": "decisions-decisions-dashboards-and-reports",
+        "name": "Decisions, Decisions: Dashboards and Reports",
+        "url": "https://www.coursera.org/learn/decisions-decisions-dashboards-and-reports",
+        "hours": 20.1,
+        "modules": [
+          "Business intelligence visualizations",
+          "Visualize results",
+          "Automate and monitor",
+          "Present business intelligence insights",
+          "Course 3 end-of-course project",
+          "AI in Business Intelligence",
+          "Put your Google Business Intelligence Certificate to work"
+        ]
+      },
+      {
+        "slug": "accelerate-your-job-search-with-ai",
+        "name": "Accelerate Your Job Search with AI",
+        "url": "https://www.coursera.org/learn/accelerate-your-job-search-with-ai",
+        "hours": 6.0,
+        "modules": [
+          "Uncover Your Transferable Skills with AI",
+          "Plan Your Job Search with AI",
+          "Manage Your Job Applications with AI",
+          "Prepare and Practice for Interviews with AI"
+        ]
+      }
+    ]
+  },
+  "google-project-management": {
+    "url": "https://www.coursera.org/professional-certificates/google-project-management",
+    "courses": [
+      {
+        "slug": "project-management-foundations",
+        "name": "Foundations of Project Management",
+        "url": "https://www.coursera.org/learn/project-management-foundations",
+        "hours": 12.7,
+        "modules": [
+          "Embarking on a career in project management",
+          "Becoming an effective project manager",
+          "The project management life cycle and methodologies",
+          "Organizational structure and culture"
+        ]
+      },
+      {
+        "slug": "project-initiation-google",
+        "name": "Project Initiation: Starting a Successful Project",
+        "url": "https://www.coursera.org/learn/project-initiation-google",
+        "hours": 14.5,
+        "modules": [
+          "Fundamentals of project initiation",
+          "Defining project goals, scope, and success criteria",
+          "Working effectively with stakeholders",
+          "Utilizing resources and tools for project success"
+        ]
+      },
+      {
+        "slug": "project-planning-google",
+        "name": "Project Planning: Putting It All Together",
+        "url": "https://www.coursera.org/learn/project-planning-google",
+        "hours": 22.8,
+        "modules": [
+          "Beginning the planning phase",
+          "Building a project plan",
+          "Managing budgeting and procurement",
+          "Managing risks effectively",
+          "Organizing communication and documentation"
+        ]
+      },
+      {
+        "slug": "project-execution-google",
+        "name": "Project Execution: Running the Project",
+        "url": "https://www.coursera.org/learn/project-execution-google",
+        "hours": 24.9,
+        "modules": [
+          "Introduction to project execution",
+          "Quality management and continuous improvement",
+          "Data-informed decision-making",
+          "Leadership and influencing skills",
+          "Effective project communication",
+          "Closing a project"
+        ]
+      },
+      {
+        "slug": "agile-project-management",
+        "name": "Agile Project Management",
+        "url": "https://www.coursera.org/learn/agile-project-management",
+        "hours": 20.0,
+        "modules": [
+          "The fundamentals of Agile",
+          "Scrum 101",
+          "Implementing Scrum",
+          "Applying Agile in the organization"
+        ]
+      },
+      {
+        "slug": "applying-project-management",
+        "name": "Capstone: Applying Project Management in the Real World",
+        "url": "https://www.coursera.org/learn/applying-project-management",
+        "hours": 41.4,
+        "modules": [
+          "Initiating a project",
+          "Building out a project plan",
+          "Maintaining quality",
+          "Effective stakeholder communication",
+          "AI in Project Management",
+          "Put your Google Project Management Certificate to work"
+        ]
+      },
+      {
+        "slug": "accelerate-your-job-search-with-ai",
+        "name": "Accelerate Your Job Search with AI",
+        "url": "https://www.coursera.org/learn/accelerate-your-job-search-with-ai",
+        "hours": 6.0,
+        "modules": [
+          "Uncover Your Transferable Skills with AI",
+          "Plan Your Job Search with AI",
+          "Manage Your Job Applications with AI",
+          "Prepare and Practice for Interviews with AI"
+        ]
+      }
+    ]
+  },
+  "uci-iot": {
+    "url": "https://www.coursera.org/specializations/iot",
+    "courses": [
+      {
+        "slug": "iot",
+        "name": "Introduction to the Internet of Things and Embedded Systems",
+        "url": "https://www.coursera.org/learn/iot",
+        "hours": 11.9,
+        "modules": [
+          "Internet of Things: Definition and Impact",
+          "Embedded Systems",
+          "Hardware and Software Components",
+          "Networking and the Internet"
+        ]
+      },
+      {
+        "slug": "arduino-platform",
+        "name": "The Arduino Platform and C Programming",
+        "url": "https://www.coursera.org/learn/arduino-platform",
+        "hours": 12.1,
+        "modules": [
+          "Arduino Environment",
+          "C Programming",
+          "Arduino Programs",
+          "Debugging Embedded Software"
+        ]
+      },
+      {
+        "slug": "interface-with-arduino",
+        "name": "Interfacing with the Arduino",
+        "url": "https://www.coursera.org/learn/interface-with-arduino",
+        "hours": 8.5,
+        "modules": [
+          "Hardware Design & Basic Electronics",
+          "Interfacing Sensors & Actuators",
+          "Arduino Software Libraries & Peripherals",
+          "Arduino Shields & IoT Networking"
+        ]
+      },
+      {
+        "slug": "raspberry-pi-platform",
+        "name": "The Raspberry Pi Platform and Python Programming for the Raspberry Pi",
+        "url": "https://www.coursera.org/learn/raspberry-pi-platform",
+        "hours": 10.9,
+        "modules": [
+          "Module 1",
+          "Module 2",
+          "Module 3",
+          "Module 4"
+        ]
+      },
+      {
+        "slug": "raspberry-pi-interface",
+        "name": "Interfacing with the Raspberry Pi",
+        "url": "https://www.coursera.org/learn/raspberry-pi-interface",
+        "hours": 11.6,
+        "modules": [
+          "Module 1",
+          "Module 2",
+          "Module 3",
+          "Module 4"
+        ]
+      },
+      {
+        "slug": "internet-of-things-project",
+        "name": "Programming for the Internet of Things Project",
+        "url": "https://www.coursera.org/learn/internet-of-things-project",
+        "hours": 8.1,
+        "modules": [
+          "Get Started",
+          "Capstone Design, Part 1",
+          "Capstone Design, Part 2",
+          "Capstone Design, Part 3",
+          "Capstone Design, Part 4 (OPTIONAL)",
+          "Specialization Wrap-Up"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,2513 @@
+{
+  "title": "Jay's DSA Plan (NeetCode 150, Python)",
+  "weeks": [
+    {
+      "week": 1,
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "label": "Arrays & Hashing",
+      "topics": [
+        "Arrays & Hashing"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "week": 2,
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "label": "Arrays & Hashing",
+      "topics": [
+        "Arrays & Hashing"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "week": 3,
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Arrays & Hashing + Two Pointers",
+      "topics": [
+        "Arrays & Hashing",
+        "Two Pointers"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "week": 4,
+      "start": "2027-01-04",
+      "end": "2027-01-10",
+      "label": "Two Pointers",
+      "topics": [
+        "Two Pointers"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "week": 5,
+      "start": "2027-01-11",
+      "end": "2027-01-17",
+      "label": "Sliding Window",
+      "topics": [
+        "Sliding Window"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "week": 6,
+      "start": "2027-01-18",
+      "end": "2027-01-24",
+      "label": "Sliding Window + Stack",
+      "topics": [
+        "Sliding Window",
+        "Stack"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "week": 7,
+      "start": "2027-01-25",
+      "end": "2027-01-31",
+      "label": "Stack + Binary Search",
+      "topics": [
+        "Stack",
+        "Binary Search"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "week": 8,
+      "start": "2027-02-01",
+      "end": "2027-02-07",
+      "label": "Revision (no new problems)",
+      "topics": [],
+      "revision": true,
+      "phase": 1,
+      "tasks": [
+        "Redo every problem marked failed or hinted",
+        "Re-solve 3 random solved problems, 25 min timer"
+      ],
+      "problemIds": []
+    },
+    {
+      "week": 9,
+      "start": "2027-02-08",
+      "end": "2027-02-14",
+      "label": "Binary Search",
+      "topics": [
+        "Binary Search"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "week": 10,
+      "start": "2027-02-15",
+      "end": "2027-02-21",
+      "label": "Binary Search + Linked List",
+      "topics": [
+        "Binary Search",
+        "Linked List"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "week": 11,
+      "start": "2027-02-22",
+      "end": "2027-02-28",
+      "label": "Linked List",
+      "topics": [
+        "Linked List"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "week": 12,
+      "start": "2027-03-01",
+      "end": "2027-03-07",
+      "label": "Linked List + Trees",
+      "topics": [
+        "Linked List",
+        "Trees"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        31,
+        32,
+        33
+      ]
+    },
+    {
+      "week": 13,
+      "start": "2027-03-08",
+      "end": "2027-03-14",
+      "label": "Trees",
+      "topics": [
+        "Trees"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        34,
+        35,
+        36
+      ]
+    },
+    {
+      "week": 14,
+      "start": "2027-03-15",
+      "end": "2027-03-21",
+      "label": "Trees",
+      "topics": [
+        "Trees"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "week": 15,
+      "start": "2027-03-22",
+      "end": "2027-03-28",
+      "label": "Trees",
+      "topics": [
+        "Trees"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "week": 16,
+      "start": "2027-03-29",
+      "end": "2027-04-04",
+      "label": "Revision (no new problems)",
+      "topics": [],
+      "revision": true,
+      "phase": 1,
+      "tasks": [
+        "Redo every problem marked failed or hinted",
+        "Re-solve 3 random solved problems, 25 min timer"
+      ],
+      "problemIds": []
+    },
+    {
+      "week": 17,
+      "start": "2027-04-05",
+      "end": "2027-04-11",
+      "label": "Trees + Heap / Priority Queue",
+      "topics": [
+        "Trees",
+        "Heap / Priority Queue"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        43,
+        44,
+        45
+      ]
+    },
+    {
+      "week": 18,
+      "start": "2027-04-12",
+      "end": "2027-04-18",
+      "label": "Heap / Priority Queue",
+      "topics": [
+        "Heap / Priority Queue"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        46,
+        47,
+        48
+      ]
+    },
+    {
+      "week": 19,
+      "start": "2027-04-19",
+      "end": "2027-04-25",
+      "label": "Backtracking",
+      "topics": [
+        "Backtracking"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        49,
+        50,
+        51
+      ]
+    },
+    {
+      "week": 20,
+      "start": "2027-04-26",
+      "end": "2027-05-02",
+      "label": "Backtracking + Tries + Graphs",
+      "topics": [
+        "Backtracking",
+        "Tries",
+        "Graphs"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "week": 21,
+      "start": "2027-05-03",
+      "end": "2027-05-09",
+      "label": "Graphs",
+      "topics": [
+        "Graphs"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        55,
+        56,
+        57
+      ]
+    },
+    {
+      "week": 22,
+      "start": "2027-05-10",
+      "end": "2027-05-16",
+      "label": "Graphs",
+      "topics": [
+        "Graphs"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "week": 23,
+      "start": "2027-05-17",
+      "end": "2027-05-23",
+      "label": "1-D DP",
+      "topics": [
+        "1-D DP"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        61,
+        62,
+        63
+      ]
+    },
+    {
+      "week": 24,
+      "start": "2027-05-24",
+      "end": "2027-05-30",
+      "label": "Revision (no new problems)",
+      "topics": [],
+      "revision": true,
+      "phase": 1,
+      "tasks": [
+        "Redo every problem marked failed or hinted",
+        "Re-solve 3 random solved problems, 25 min timer"
+      ],
+      "problemIds": []
+    },
+    {
+      "week": 25,
+      "start": "2027-05-31",
+      "end": "2027-06-06",
+      "label": "1-D DP",
+      "topics": [
+        "1-D DP"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        64,
+        65,
+        66
+      ]
+    },
+    {
+      "week": 26,
+      "start": "2027-06-07",
+      "end": "2027-06-13",
+      "label": "1-D DP + 2-D DP",
+      "topics": [
+        "1-D DP",
+        "2-D DP"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        67,
+        68,
+        69
+      ]
+    },
+    {
+      "week": 27,
+      "start": "2027-06-14",
+      "end": "2027-06-20",
+      "label": "Greedy + Intervals",
+      "topics": [
+        "Greedy",
+        "Intervals"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        70,
+        71,
+        72
+      ]
+    },
+    {
+      "week": 28,
+      "start": "2027-06-21",
+      "end": "2027-06-27",
+      "label": "Intervals",
+      "topics": [
+        "Intervals"
+      ],
+      "revision": false,
+      "phase": 1,
+      "tasks": [],
+      "problemIds": [
+        73,
+        74
+      ]
+    },
+    {
+      "week": 29,
+      "start": "2027-06-28",
+      "end": "2027-07-04",
+      "label": "Arrays & Hashing + Two Pointers + Sliding Window",
+      "topics": [
+        "Arrays & Hashing",
+        "Two Pointers",
+        "Sliding Window"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        75,
+        76,
+        77
+      ]
+    },
+    {
+      "week": 30,
+      "start": "2027-07-05",
+      "end": "2027-07-11",
+      "label": "Sliding Window + Stack",
+      "topics": [
+        "Sliding Window",
+        "Stack"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        78,
+        79,
+        80
+      ]
+    },
+    {
+      "week": 31,
+      "start": "2027-07-12",
+      "end": "2027-07-18",
+      "label": "Stack + Binary Search",
+      "topics": [
+        "Stack",
+        "Binary Search"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        81,
+        82,
+        83
+      ]
+    },
+    {
+      "week": 32,
+      "start": "2027-07-19",
+      "end": "2027-07-25",
+      "label": "Linked List",
+      "topics": [
+        "Linked List"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        84,
+        85,
+        86
+      ]
+    },
+    {
+      "week": 33,
+      "start": "2027-07-26",
+      "end": "2027-08-01",
+      "label": "Linked List + Trees",
+      "topics": [
+        "Linked List",
+        "Trees"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        87,
+        88,
+        89
+      ]
+    },
+    {
+      "week": 34,
+      "start": "2027-08-02",
+      "end": "2027-08-08",
+      "label": "Trees + Heap / Priority Queue",
+      "topics": [
+        "Trees",
+        "Heap / Priority Queue"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        90,
+        91,
+        92
+      ]
+    },
+    {
+      "week": 35,
+      "start": "2027-08-09",
+      "end": "2027-08-15",
+      "label": "Revision (no new problems)",
+      "topics": [],
+      "revision": true,
+      "phase": 2,
+      "tasks": [
+        "Redo every problem marked failed or hinted",
+        "Re-solve 3 random solved problems, 25 min timer"
+      ],
+      "problemIds": []
+    },
+    {
+      "week": 36,
+      "start": "2027-08-16",
+      "end": "2027-08-22",
+      "label": "Heap / Priority Queue + Backtracking",
+      "topics": [
+        "Heap / Priority Queue",
+        "Backtracking"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        93,
+        94,
+        95
+      ]
+    },
+    {
+      "week": 37,
+      "start": "2027-08-23",
+      "end": "2027-08-29",
+      "label": "Backtracking",
+      "topics": [
+        "Backtracking"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        96,
+        97,
+        98
+      ]
+    },
+    {
+      "week": 38,
+      "start": "2027-08-30",
+      "end": "2027-09-05",
+      "label": "Tries + Graphs",
+      "topics": [
+        "Tries",
+        "Graphs"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        99,
+        100,
+        101
+      ]
+    },
+    {
+      "week": 39,
+      "start": "2027-09-06",
+      "end": "2027-09-12",
+      "label": "Graphs",
+      "topics": [
+        "Graphs"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        102,
+        103,
+        104
+      ]
+    },
+    {
+      "week": 40,
+      "start": "2027-09-13",
+      "end": "2027-09-19",
+      "label": "Graphs + Advanced Graphs",
+      "topics": [
+        "Graphs",
+        "Advanced Graphs"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        105,
+        106,
+        107
+      ]
+    },
+    {
+      "week": 41,
+      "start": "2027-09-20",
+      "end": "2027-09-26",
+      "label": "Advanced Graphs",
+      "topics": [
+        "Advanced Graphs"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        108,
+        109,
+        110
+      ]
+    },
+    {
+      "week": 42,
+      "start": "2027-09-27",
+      "end": "2027-10-03",
+      "label": "Revision (no new problems)",
+      "topics": [],
+      "revision": true,
+      "phase": 2,
+      "tasks": [
+        "Redo every problem marked failed or hinted",
+        "Re-solve 3 random solved problems, 25 min timer"
+      ],
+      "problemIds": []
+    },
+    {
+      "week": 43,
+      "start": "2027-10-04",
+      "end": "2027-10-10",
+      "label": "Advanced Graphs + 1-D DP",
+      "topics": [
+        "Advanced Graphs",
+        "1-D DP"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        111,
+        112,
+        113
+      ]
+    },
+    {
+      "week": 44,
+      "start": "2027-10-11",
+      "end": "2027-10-17",
+      "label": "1-D DP",
+      "topics": [
+        "1-D DP"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        114,
+        115,
+        116
+      ]
+    },
+    {
+      "week": 45,
+      "start": "2027-10-18",
+      "end": "2027-10-24",
+      "label": "1-D DP + 2-D DP",
+      "topics": [
+        "1-D DP",
+        "2-D DP"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        117,
+        118,
+        119
+      ]
+    },
+    {
+      "week": 46,
+      "start": "2027-10-25",
+      "end": "2027-10-31",
+      "label": "2-D DP",
+      "topics": [
+        "2-D DP"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        120,
+        121,
+        122
+      ]
+    },
+    {
+      "week": 47,
+      "start": "2027-11-01",
+      "end": "2027-11-07",
+      "label": "2-D DP",
+      "topics": [
+        "2-D DP"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        123,
+        124,
+        125
+      ]
+    },
+    {
+      "week": 48,
+      "start": "2027-11-08",
+      "end": "2027-11-14",
+      "label": "2-D DP + Greedy",
+      "topics": [
+        "2-D DP",
+        "Greedy"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        126,
+        127,
+        128
+      ]
+    },
+    {
+      "week": 49,
+      "start": "2027-11-15",
+      "end": "2027-11-21",
+      "label": "Revision (no new problems)",
+      "topics": [],
+      "revision": true,
+      "phase": 2,
+      "tasks": [
+        "Redo every problem marked failed or hinted",
+        "Re-solve 3 random solved problems, 25 min timer"
+      ],
+      "problemIds": []
+    },
+    {
+      "week": 50,
+      "start": "2027-11-22",
+      "end": "2027-11-28",
+      "label": "Greedy",
+      "topics": [
+        "Greedy"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        129,
+        130,
+        131
+      ]
+    },
+    {
+      "week": 51,
+      "start": "2027-11-29",
+      "end": "2027-12-05",
+      "label": "Greedy + Intervals",
+      "topics": [
+        "Greedy",
+        "Intervals"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        132,
+        133,
+        134
+      ]
+    },
+    {
+      "week": 52,
+      "start": "2027-12-06",
+      "end": "2027-12-12",
+      "label": "Intervals + Math & Geometry",
+      "topics": [
+        "Intervals",
+        "Math & Geometry"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        135,
+        136,
+        137
+      ]
+    },
+    {
+      "week": 53,
+      "start": "2027-12-13",
+      "end": "2027-12-19",
+      "label": "Math & Geometry",
+      "topics": [
+        "Math & Geometry"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        138,
+        139,
+        140
+      ]
+    },
+    {
+      "week": 54,
+      "start": "2027-12-20",
+      "end": "2027-12-26",
+      "label": "Math & Geometry",
+      "topics": [
+        "Math & Geometry"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        141,
+        142,
+        143
+      ]
+    },
+    {
+      "week": 55,
+      "start": "2027-12-27",
+      "end": "2028-01-02",
+      "label": "Bit Manipulation",
+      "topics": [
+        "Bit Manipulation"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        144,
+        145,
+        146
+      ]
+    },
+    {
+      "week": 56,
+      "start": "2028-01-03",
+      "end": "2028-01-09",
+      "label": "Revision (no new problems)",
+      "topics": [],
+      "revision": true,
+      "phase": 2,
+      "tasks": [
+        "Redo every problem marked failed or hinted",
+        "Re-solve 3 random solved problems, 25 min timer"
+      ],
+      "problemIds": []
+    },
+    {
+      "week": 57,
+      "start": "2028-01-10",
+      "end": "2028-01-16",
+      "label": "Bit Manipulation",
+      "topics": [
+        "Bit Manipulation"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        147,
+        148,
+        149
+      ]
+    },
+    {
+      "week": 58,
+      "start": "2028-01-17",
+      "end": "2028-01-23",
+      "label": "Bit Manipulation",
+      "topics": [
+        "Bit Manipulation"
+      ],
+      "revision": false,
+      "phase": 2,
+      "tasks": [],
+      "problemIds": [
+        150
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "id": 1,
+      "name": "Contains Duplicate",
+      "link": "https://leetcode.com/problems/contains-duplicate/",
+      "difficulty": "Easy",
+      "topic": "Arrays & Hashing",
+      "week": 1,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 2,
+      "name": "Valid Anagram",
+      "link": "https://leetcode.com/problems/valid-anagram/",
+      "difficulty": "Easy",
+      "topic": "Arrays & Hashing",
+      "week": 1,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 3,
+      "name": "Two Sum",
+      "link": "https://leetcode.com/problems/two-sum/",
+      "difficulty": "Easy",
+      "topic": "Arrays & Hashing",
+      "week": 1,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 4,
+      "name": "Group Anagrams",
+      "link": "https://leetcode.com/problems/group-anagrams/",
+      "difficulty": "Medium",
+      "topic": "Arrays & Hashing",
+      "week": 2,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 5,
+      "name": "Top K Frequent Elements",
+      "link": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "difficulty": "Medium",
+      "topic": "Arrays & Hashing",
+      "week": 2,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 6,
+      "name": "Product of Array Except Self",
+      "link": "https://leetcode.com/problems/product-of-array-except-self/",
+      "difficulty": "Medium",
+      "topic": "Arrays & Hashing",
+      "week": 2,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 7,
+      "name": "Valid Sudoku",
+      "link": "https://leetcode.com/problems/valid-sudoku/",
+      "difficulty": "Medium",
+      "topic": "Arrays & Hashing",
+      "week": 3,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 8,
+      "name": "Longest Consecutive Sequence",
+      "link": "https://leetcode.com/problems/longest-consecutive-sequence/",
+      "difficulty": "Medium",
+      "topic": "Arrays & Hashing",
+      "week": 3,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 9,
+      "name": "Valid Palindrome",
+      "link": "https://leetcode.com/problems/valid-palindrome/",
+      "difficulty": "Easy",
+      "topic": "Two Pointers",
+      "week": 3,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 10,
+      "name": "Two Sum II - Input Array Is Sorted",
+      "link": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "difficulty": "Medium",
+      "topic": "Two Pointers",
+      "week": 4,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 11,
+      "name": "3Sum",
+      "link": "https://leetcode.com/problems/3sum/",
+      "difficulty": "Medium",
+      "topic": "Two Pointers",
+      "week": 4,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 12,
+      "name": "Container With Most Water",
+      "link": "https://leetcode.com/problems/container-with-most-water/",
+      "difficulty": "Medium",
+      "topic": "Two Pointers",
+      "week": 4,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 13,
+      "name": "Best Time to Buy and Sell Stock",
+      "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+      "difficulty": "Easy",
+      "topic": "Sliding Window",
+      "week": 5,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 14,
+      "name": "Longest Substring Without Repeating Characters",
+      "link": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+      "difficulty": "Medium",
+      "topic": "Sliding Window",
+      "week": 5,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 15,
+      "name": "Longest Repeating Character Replacement",
+      "link": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+      "difficulty": "Medium",
+      "topic": "Sliding Window",
+      "week": 5,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 16,
+      "name": "Permutation in String",
+      "link": "https://leetcode.com/problems/permutation-in-string/",
+      "difficulty": "Medium",
+      "topic": "Sliding Window",
+      "week": 6,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 17,
+      "name": "Valid Parentheses",
+      "link": "https://leetcode.com/problems/valid-parentheses/",
+      "difficulty": "Easy",
+      "topic": "Stack",
+      "week": 6,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 18,
+      "name": "Min Stack",
+      "link": "https://leetcode.com/problems/min-stack/",
+      "difficulty": "Medium",
+      "topic": "Stack",
+      "week": 6,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 19,
+      "name": "Evaluate Reverse Polish Notation",
+      "link": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+      "difficulty": "Medium",
+      "topic": "Stack",
+      "week": 7,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 20,
+      "name": "Daily Temperatures",
+      "link": "https://leetcode.com/problems/daily-temperatures/",
+      "difficulty": "Medium",
+      "topic": "Stack",
+      "week": 7,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 21,
+      "name": "Binary Search",
+      "link": "https://leetcode.com/problems/binary-search/",
+      "difficulty": "Easy",
+      "topic": "Binary Search",
+      "week": 7,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 22,
+      "name": "Search a 2D Matrix",
+      "link": "https://leetcode.com/problems/search-a-2d-matrix/",
+      "difficulty": "Medium",
+      "topic": "Binary Search",
+      "week": 9,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 23,
+      "name": "Koko Eating Bananas",
+      "link": "https://leetcode.com/problems/koko-eating-bananas/",
+      "difficulty": "Medium",
+      "topic": "Binary Search",
+      "week": 9,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 24,
+      "name": "Find Minimum in Rotated Sorted Array",
+      "link": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+      "difficulty": "Medium",
+      "topic": "Binary Search",
+      "week": 9,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 25,
+      "name": "Search in Rotated Sorted Array",
+      "link": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+      "difficulty": "Medium",
+      "topic": "Binary Search",
+      "week": 10,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 26,
+      "name": "Reverse Linked List",
+      "link": "https://leetcode.com/problems/reverse-linked-list/",
+      "difficulty": "Easy",
+      "topic": "Linked List",
+      "week": 10,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 27,
+      "name": "Merge Two Sorted Lists",
+      "link": "https://leetcode.com/problems/merge-two-sorted-lists/",
+      "difficulty": "Easy",
+      "topic": "Linked List",
+      "week": 10,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 28,
+      "name": "Linked List Cycle",
+      "link": "https://leetcode.com/problems/linked-list-cycle/",
+      "difficulty": "Easy",
+      "topic": "Linked List",
+      "week": 11,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 29,
+      "name": "Reorder List",
+      "link": "https://leetcode.com/problems/reorder-list/",
+      "difficulty": "Medium",
+      "topic": "Linked List",
+      "week": 11,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 30,
+      "name": "Remove Nth Node From End of List",
+      "link": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+      "difficulty": "Medium",
+      "topic": "Linked List",
+      "week": 11,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 31,
+      "name": "Add Two Numbers",
+      "link": "https://leetcode.com/problems/add-two-numbers/",
+      "difficulty": "Medium",
+      "topic": "Linked List",
+      "week": 12,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 32,
+      "name": "LRU Cache",
+      "link": "https://leetcode.com/problems/lru-cache/",
+      "difficulty": "Medium",
+      "topic": "Linked List",
+      "week": 12,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 33,
+      "name": "Invert Binary Tree",
+      "link": "https://leetcode.com/problems/invert-binary-tree/",
+      "difficulty": "Easy",
+      "topic": "Trees",
+      "week": 12,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 34,
+      "name": "Maximum Depth of Binary Tree",
+      "link": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+      "difficulty": "Easy",
+      "topic": "Trees",
+      "week": 13,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 35,
+      "name": "Diameter of Binary Tree",
+      "link": "https://leetcode.com/problems/diameter-of-binary-tree/",
+      "difficulty": "Easy",
+      "topic": "Trees",
+      "week": 13,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 36,
+      "name": "Balanced Binary Tree",
+      "link": "https://leetcode.com/problems/balanced-binary-tree/",
+      "difficulty": "Easy",
+      "topic": "Trees",
+      "week": 13,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 37,
+      "name": "Same Tree",
+      "link": "https://leetcode.com/problems/same-tree/",
+      "difficulty": "Easy",
+      "topic": "Trees",
+      "week": 14,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 38,
+      "name": "Subtree of Another Tree",
+      "link": "https://leetcode.com/problems/subtree-of-another-tree/",
+      "difficulty": "Easy",
+      "topic": "Trees",
+      "week": 14,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 39,
+      "name": "Lowest Common Ancestor of a Binary Search Tree",
+      "link": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+      "difficulty": "Medium",
+      "topic": "Trees",
+      "week": 14,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 40,
+      "name": "Binary Tree Level Order Traversal",
+      "link": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+      "difficulty": "Medium",
+      "topic": "Trees",
+      "week": 15,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 41,
+      "name": "Binary Tree Right Side View",
+      "link": "https://leetcode.com/problems/binary-tree-right-side-view/",
+      "difficulty": "Medium",
+      "topic": "Trees",
+      "week": 15,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 42,
+      "name": "Count Good Nodes in Binary Tree",
+      "link": "https://leetcode.com/problems/count-good-nodes-in-binary-tree/",
+      "difficulty": "Medium",
+      "topic": "Trees",
+      "week": 15,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 43,
+      "name": "Validate Binary Search Tree",
+      "link": "https://leetcode.com/problems/validate-binary-search-tree/",
+      "difficulty": "Medium",
+      "topic": "Trees",
+      "week": 17,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 44,
+      "name": "Kth Smallest Element in a BST",
+      "link": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+      "difficulty": "Medium",
+      "topic": "Trees",
+      "week": 17,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 45,
+      "name": "Kth Largest Element in a Stream",
+      "link": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+      "difficulty": "Easy",
+      "topic": "Heap / Priority Queue",
+      "week": 17,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 46,
+      "name": "Last Stone Weight",
+      "link": "https://leetcode.com/problems/last-stone-weight/",
+      "difficulty": "Easy",
+      "topic": "Heap / Priority Queue",
+      "week": 18,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 47,
+      "name": "K Closest Points to Origin",
+      "link": "https://leetcode.com/problems/k-closest-points-to-origin/",
+      "difficulty": "Medium",
+      "topic": "Heap / Priority Queue",
+      "week": 18,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 48,
+      "name": "Kth Largest Element in an Array",
+      "link": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+      "difficulty": "Medium",
+      "topic": "Heap / Priority Queue",
+      "week": 18,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 49,
+      "name": "Subsets",
+      "link": "https://leetcode.com/problems/subsets/",
+      "difficulty": "Medium",
+      "topic": "Backtracking",
+      "week": 19,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 50,
+      "name": "Combination Sum",
+      "link": "https://leetcode.com/problems/combination-sum/",
+      "difficulty": "Medium",
+      "topic": "Backtracking",
+      "week": 19,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 51,
+      "name": "Permutations",
+      "link": "https://leetcode.com/problems/permutations/",
+      "difficulty": "Medium",
+      "topic": "Backtracking",
+      "week": 19,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 52,
+      "name": "Word Search",
+      "link": "https://leetcode.com/problems/word-search/",
+      "difficulty": "Medium",
+      "topic": "Backtracking",
+      "week": 20,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 53,
+      "name": "Implement Trie (Prefix Tree)",
+      "link": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+      "difficulty": "Medium",
+      "topic": "Tries",
+      "week": 20,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 54,
+      "name": "Number of Islands",
+      "link": "https://leetcode.com/problems/number-of-islands/",
+      "difficulty": "Medium",
+      "topic": "Graphs",
+      "week": 20,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 55,
+      "name": "Max Area of Island",
+      "link": "https://leetcode.com/problems/max-area-of-island/",
+      "difficulty": "Medium",
+      "topic": "Graphs",
+      "week": 21,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 56,
+      "name": "Clone Graph",
+      "link": "https://leetcode.com/problems/clone-graph/",
+      "difficulty": "Medium",
+      "topic": "Graphs",
+      "week": 21,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 57,
+      "name": "Rotting Oranges",
+      "link": "https://leetcode.com/problems/rotting-oranges/",
+      "difficulty": "Medium",
+      "topic": "Graphs",
+      "week": 21,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 58,
+      "name": "Pacific Atlantic Water Flow",
+      "link": "https://leetcode.com/problems/pacific-atlantic-water-flow/",
+      "difficulty": "Medium",
+      "topic": "Graphs",
+      "week": 22,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 59,
+      "name": "Course Schedule",
+      "link": "https://leetcode.com/problems/course-schedule/",
+      "difficulty": "Medium",
+      "topic": "Graphs",
+      "week": 22,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 60,
+      "name": "Course Schedule II",
+      "link": "https://leetcode.com/problems/course-schedule-ii/",
+      "difficulty": "Medium",
+      "topic": "Graphs",
+      "week": 22,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 61,
+      "name": "Climbing Stairs",
+      "link": "https://leetcode.com/problems/climbing-stairs/",
+      "difficulty": "Easy",
+      "topic": "1-D DP",
+      "week": 23,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 62,
+      "name": "Min Cost Climbing Stairs",
+      "link": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+      "difficulty": "Easy",
+      "topic": "1-D DP",
+      "week": 23,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 63,
+      "name": "House Robber",
+      "link": "https://leetcode.com/problems/house-robber/",
+      "difficulty": "Medium",
+      "topic": "1-D DP",
+      "week": 23,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 64,
+      "name": "House Robber II",
+      "link": "https://leetcode.com/problems/house-robber-ii/",
+      "difficulty": "Medium",
+      "topic": "1-D DP",
+      "week": 25,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 65,
+      "name": "Coin Change",
+      "link": "https://leetcode.com/problems/coin-change/",
+      "difficulty": "Medium",
+      "topic": "1-D DP",
+      "week": 25,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 66,
+      "name": "Word Break",
+      "link": "https://leetcode.com/problems/word-break/",
+      "difficulty": "Medium",
+      "topic": "1-D DP",
+      "week": 25,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 67,
+      "name": "Longest Increasing Subsequence",
+      "link": "https://leetcode.com/problems/longest-increasing-subsequence/",
+      "difficulty": "Medium",
+      "topic": "1-D DP",
+      "week": 26,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 68,
+      "name": "Unique Paths",
+      "link": "https://leetcode.com/problems/unique-paths/",
+      "difficulty": "Medium",
+      "topic": "2-D DP",
+      "week": 26,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 69,
+      "name": "Longest Common Subsequence",
+      "link": "https://leetcode.com/problems/longest-common-subsequence/",
+      "difficulty": "Medium",
+      "topic": "2-D DP",
+      "week": 26,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 70,
+      "name": "Maximum Subarray",
+      "link": "https://leetcode.com/problems/maximum-subarray/",
+      "difficulty": "Medium",
+      "topic": "Greedy",
+      "week": 27,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 71,
+      "name": "Jump Game",
+      "link": "https://leetcode.com/problems/jump-game/",
+      "difficulty": "Medium",
+      "topic": "Greedy",
+      "week": 27,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 72,
+      "name": "Insert Interval",
+      "link": "https://leetcode.com/problems/insert-interval/",
+      "difficulty": "Medium",
+      "topic": "Intervals",
+      "week": 27,
+      "day": "Fri",
+      "phase": 1
+    },
+    {
+      "id": 73,
+      "name": "Merge Intervals",
+      "link": "https://leetcode.com/problems/merge-intervals/",
+      "difficulty": "Medium",
+      "topic": "Intervals",
+      "week": 28,
+      "day": "Mon",
+      "phase": 1
+    },
+    {
+      "id": 74,
+      "name": "Non-overlapping Intervals",
+      "link": "https://leetcode.com/problems/non-overlapping-intervals/",
+      "difficulty": "Medium",
+      "topic": "Intervals",
+      "week": 28,
+      "day": "Wed",
+      "phase": 1
+    },
+    {
+      "id": 75,
+      "name": "Encode and Decode TinyURL",
+      "link": "https://leetcode.com/problems/encode-and-decode-tinyurl/",
+      "difficulty": "Medium",
+      "topic": "Arrays & Hashing",
+      "week": 29,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 76,
+      "name": "Trapping Rain Water",
+      "link": "https://leetcode.com/problems/trapping-rain-water/",
+      "difficulty": "Hard",
+      "topic": "Two Pointers",
+      "week": 29,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 77,
+      "name": "Minimum Window Substring",
+      "link": "https://leetcode.com/problems/minimum-window-substring/",
+      "difficulty": "Hard",
+      "topic": "Sliding Window",
+      "week": 29,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 78,
+      "name": "Sliding Window Maximum",
+      "link": "https://leetcode.com/problems/sliding-window-maximum/",
+      "difficulty": "Hard",
+      "topic": "Sliding Window",
+      "week": 30,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 79,
+      "name": "Generate Parentheses",
+      "link": "https://leetcode.com/problems/generate-parentheses/",
+      "difficulty": "Medium",
+      "topic": "Stack",
+      "week": 30,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 80,
+      "name": "Car Fleet",
+      "link": "https://leetcode.com/problems/car-fleet/",
+      "difficulty": "Medium",
+      "topic": "Stack",
+      "week": 30,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 81,
+      "name": "Largest Rectangle in Histogram",
+      "link": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+      "difficulty": "Hard",
+      "topic": "Stack",
+      "week": 31,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 82,
+      "name": "Time Based Key-Value Store",
+      "link": "https://leetcode.com/problems/time-based-key-value-store/",
+      "difficulty": "Medium",
+      "topic": "Binary Search",
+      "week": 31,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 83,
+      "name": "Median of Two Sorted Arrays",
+      "link": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+      "difficulty": "Hard",
+      "topic": "Binary Search",
+      "week": 31,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 84,
+      "name": "Copy List with Random Pointer",
+      "link": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+      "difficulty": "Medium",
+      "topic": "Linked List",
+      "week": 32,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 85,
+      "name": "Find the Duplicate Number",
+      "link": "https://leetcode.com/problems/find-the-duplicate-number/",
+      "difficulty": "Medium",
+      "topic": "Linked List",
+      "week": 32,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 86,
+      "name": "Merge k Sorted Lists",
+      "link": "https://leetcode.com/problems/merge-k-sorted-lists/",
+      "difficulty": "Hard",
+      "topic": "Linked List",
+      "week": 32,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 87,
+      "name": "Reverse Nodes in k-Group",
+      "link": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+      "difficulty": "Hard",
+      "topic": "Linked List",
+      "week": 33,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 88,
+      "name": "Construct Binary Tree from Preorder and Inorder Traversal",
+      "link": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+      "difficulty": "Medium",
+      "topic": "Trees",
+      "week": 33,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 89,
+      "name": "Binary Tree Maximum Path Sum",
+      "link": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+      "difficulty": "Hard",
+      "topic": "Trees",
+      "week": 33,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 90,
+      "name": "Serialize and Deserialize Binary Tree",
+      "link": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+      "difficulty": "Hard",
+      "topic": "Trees",
+      "week": 34,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 91,
+      "name": "Task Scheduler",
+      "link": "https://leetcode.com/problems/task-scheduler/",
+      "difficulty": "Medium",
+      "topic": "Heap / Priority Queue",
+      "week": 34,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 92,
+      "name": "Design Twitter",
+      "link": "https://leetcode.com/problems/design-twitter/",
+      "difficulty": "Medium",
+      "topic": "Heap / Priority Queue",
+      "week": 34,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 93,
+      "name": "Find Median from Data Stream",
+      "link": "https://leetcode.com/problems/find-median-from-data-stream/",
+      "difficulty": "Hard",
+      "topic": "Heap / Priority Queue",
+      "week": 36,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 94,
+      "name": "Subsets II",
+      "link": "https://leetcode.com/problems/subsets-ii/",
+      "difficulty": "Medium",
+      "topic": "Backtracking",
+      "week": 36,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 95,
+      "name": "Combination Sum II",
+      "link": "https://leetcode.com/problems/combination-sum-ii/",
+      "difficulty": "Medium",
+      "topic": "Backtracking",
+      "week": 36,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 96,
+      "name": "Palindrome Partitioning",
+      "link": "https://leetcode.com/problems/palindrome-partitioning/",
+      "difficulty": "Medium",
+      "topic": "Backtracking",
+      "week": 37,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 97,
+      "name": "Letter Combinations of a Phone Number",
+      "link": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+      "difficulty": "Medium",
+      "topic": "Backtracking",
+      "week": 37,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 98,
+      "name": "N-Queens",
+      "link": "https://leetcode.com/problems/n-queens/",
+      "difficulty": "Hard",
+      "topic": "Backtracking",
+      "week": 37,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 99,
+      "name": "Design Add and Search Words Data Structure",
+      "link": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+      "difficulty": "Medium",
+      "topic": "Tries",
+      "week": 38,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 100,
+      "name": "Word Search II",
+      "link": "https://leetcode.com/problems/word-search-ii/",
+      "difficulty": "Hard",
+      "topic": "Tries",
+      "week": 38,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 101,
+      "name": "01 Matrix",
+      "link": "https://leetcode.com/problems/01-matrix/",
+      "difficulty": "Medium",
+      "topic": "Graphs",
+      "week": 38,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 102,
+      "name": "Surrounded Regions",
+      "link": "https://leetcode.com/problems/surrounded-regions/",
+      "difficulty": "Medium",
+      "topic": "Graphs",
+      "week": 39,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 103,
+      "name": "Find if Path Exists in Graph",
+      "link": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+      "difficulty": "Easy",
+      "topic": "Graphs",
+      "week": 39,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 104,
+      "name": "Number of Provinces",
+      "link": "https://leetcode.com/problems/number-of-provinces/",
+      "difficulty": "Medium",
+      "topic": "Graphs",
+      "week": 39,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 105,
+      "name": "Redundant Connection",
+      "link": "https://leetcode.com/problems/redundant-connection/",
+      "difficulty": "Medium",
+      "topic": "Graphs",
+      "week": 40,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 106,
+      "name": "Word Ladder",
+      "link": "https://leetcode.com/problems/word-ladder/",
+      "difficulty": "Hard",
+      "topic": "Advanced Graphs",
+      "week": 40,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 107,
+      "name": "Reconstruct Itinerary",
+      "link": "https://leetcode.com/problems/reconstruct-itinerary/",
+      "difficulty": "Hard",
+      "topic": "Advanced Graphs",
+      "week": 40,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 108,
+      "name": "Min Cost to Connect All Points",
+      "link": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+      "difficulty": "Medium",
+      "topic": "Advanced Graphs",
+      "week": 41,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 109,
+      "name": "Network Delay Time",
+      "link": "https://leetcode.com/problems/network-delay-time/",
+      "difficulty": "Medium",
+      "topic": "Advanced Graphs",
+      "week": 41,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 110,
+      "name": "Swim in Rising Water",
+      "link": "https://leetcode.com/problems/swim-in-rising-water/",
+      "difficulty": "Hard",
+      "topic": "Advanced Graphs",
+      "week": 41,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 111,
+      "name": "Find All Possible Recipes from Given Supplies",
+      "link": "https://leetcode.com/problems/find-all-possible-recipes-from-given-supplies/",
+      "difficulty": "Medium",
+      "topic": "Advanced Graphs",
+      "week": 43,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 112,
+      "name": "Cheapest Flights Within K Stops",
+      "link": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+      "difficulty": "Medium",
+      "topic": "Advanced Graphs",
+      "week": 43,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 113,
+      "name": "Longest Palindromic Substring",
+      "link": "https://leetcode.com/problems/longest-palindromic-substring/",
+      "difficulty": "Medium",
+      "topic": "1-D DP",
+      "week": 43,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 114,
+      "name": "Palindromic Substrings",
+      "link": "https://leetcode.com/problems/palindromic-substrings/",
+      "difficulty": "Medium",
+      "topic": "1-D DP",
+      "week": 44,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 115,
+      "name": "Decode Ways",
+      "link": "https://leetcode.com/problems/decode-ways/",
+      "difficulty": "Medium",
+      "topic": "1-D DP",
+      "week": 44,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 116,
+      "name": "Maximum Product Subarray",
+      "link": "https://leetcode.com/problems/maximum-product-subarray/",
+      "difficulty": "Medium",
+      "topic": "1-D DP",
+      "week": 44,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 117,
+      "name": "Partition Equal Subset Sum",
+      "link": "https://leetcode.com/problems/partition-equal-subset-sum/",
+      "difficulty": "Medium",
+      "topic": "1-D DP",
+      "week": 45,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 118,
+      "name": "Best Time to Buy and Sell Stock with Cooldown",
+      "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
+      "difficulty": "Medium",
+      "topic": "2-D DP",
+      "week": 45,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 119,
+      "name": "Coin Change II",
+      "link": "https://leetcode.com/problems/coin-change-ii/",
+      "difficulty": "Medium",
+      "topic": "2-D DP",
+      "week": 45,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 120,
+      "name": "Target Sum",
+      "link": "https://leetcode.com/problems/target-sum/",
+      "difficulty": "Medium",
+      "topic": "2-D DP",
+      "week": 46,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 121,
+      "name": "Interleaving String",
+      "link": "https://leetcode.com/problems/interleaving-string/",
+      "difficulty": "Medium",
+      "topic": "2-D DP",
+      "week": 46,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 122,
+      "name": "Longest Increasing Path in a Matrix",
+      "link": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix/",
+      "difficulty": "Hard",
+      "topic": "2-D DP",
+      "week": 46,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 123,
+      "name": "Distinct Subsequences",
+      "link": "https://leetcode.com/problems/distinct-subsequences/",
+      "difficulty": "Hard",
+      "topic": "2-D DP",
+      "week": 47,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 124,
+      "name": "Edit Distance",
+      "link": "https://leetcode.com/problems/edit-distance/",
+      "difficulty": "Medium",
+      "topic": "2-D DP",
+      "week": 47,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 125,
+      "name": "Burst Balloons",
+      "link": "https://leetcode.com/problems/burst-balloons/",
+      "difficulty": "Hard",
+      "topic": "2-D DP",
+      "week": 47,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 126,
+      "name": "Regular Expression Matching",
+      "link": "https://leetcode.com/problems/regular-expression-matching/",
+      "difficulty": "Hard",
+      "topic": "2-D DP",
+      "week": 48,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 127,
+      "name": "Jump Game II",
+      "link": "https://leetcode.com/problems/jump-game-ii/",
+      "difficulty": "Medium",
+      "topic": "Greedy",
+      "week": 48,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 128,
+      "name": "Gas Station",
+      "link": "https://leetcode.com/problems/gas-station/",
+      "difficulty": "Medium",
+      "topic": "Greedy",
+      "week": 48,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 129,
+      "name": "Hand of Straights",
+      "link": "https://leetcode.com/problems/hand-of-straights/",
+      "difficulty": "Medium",
+      "topic": "Greedy",
+      "week": 50,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 130,
+      "name": "Merge Triplets to Form Target Triplet",
+      "link": "https://leetcode.com/problems/merge-triplets-to-form-target-triplet/",
+      "difficulty": "Medium",
+      "topic": "Greedy",
+      "week": 50,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 131,
+      "name": "Partition Labels",
+      "link": "https://leetcode.com/problems/partition-labels/",
+      "difficulty": "Medium",
+      "topic": "Greedy",
+      "week": 50,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 132,
+      "name": "Valid Parenthesis String",
+      "link": "https://leetcode.com/problems/valid-parenthesis-string/",
+      "difficulty": "Medium",
+      "topic": "Greedy",
+      "week": 51,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 133,
+      "name": "Determine if Two Events Have Conflict",
+      "link": "https://leetcode.com/problems/determine-if-two-events-have-conflict/",
+      "difficulty": "Easy",
+      "topic": "Intervals",
+      "week": 51,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 134,
+      "name": "Divide Intervals Into Minimum Number of Groups",
+      "link": "https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/",
+      "difficulty": "Medium",
+      "topic": "Intervals",
+      "week": 51,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 135,
+      "name": "Minimum Interval to Include Each Query",
+      "link": "https://leetcode.com/problems/minimum-interval-to-include-each-query/",
+      "difficulty": "Hard",
+      "topic": "Intervals",
+      "week": 52,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 136,
+      "name": "Rotate Image",
+      "link": "https://leetcode.com/problems/rotate-image/",
+      "difficulty": "Medium",
+      "topic": "Math & Geometry",
+      "week": 52,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 137,
+      "name": "Spiral Matrix",
+      "link": "https://leetcode.com/problems/spiral-matrix/",
+      "difficulty": "Medium",
+      "topic": "Math & Geometry",
+      "week": 52,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 138,
+      "name": "Set Matrix Zeroes",
+      "link": "https://leetcode.com/problems/set-matrix-zeroes/",
+      "difficulty": "Medium",
+      "topic": "Math & Geometry",
+      "week": 53,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 139,
+      "name": "Happy Number",
+      "link": "https://leetcode.com/problems/happy-number/",
+      "difficulty": "Easy",
+      "topic": "Math & Geometry",
+      "week": 53,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 140,
+      "name": "Plus One",
+      "link": "https://leetcode.com/problems/plus-one/",
+      "difficulty": "Easy",
+      "topic": "Math & Geometry",
+      "week": 53,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 141,
+      "name": "Pow(x n)",
+      "link": "https://leetcode.com/problems/powx-n/",
+      "difficulty": "Medium",
+      "topic": "Math & Geometry",
+      "week": 54,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 142,
+      "name": "Multiply Strings",
+      "link": "https://leetcode.com/problems/multiply-strings/",
+      "difficulty": "Medium",
+      "topic": "Math & Geometry",
+      "week": 54,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 143,
+      "name": "Detect Squares",
+      "link": "https://leetcode.com/problems/detect-squares/",
+      "difficulty": "Medium",
+      "topic": "Math & Geometry",
+      "week": 54,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 144,
+      "name": "Single Number",
+      "link": "https://leetcode.com/problems/single-number/",
+      "difficulty": "Easy",
+      "topic": "Bit Manipulation",
+      "week": 55,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 145,
+      "name": "Number of 1 Bits",
+      "link": "https://leetcode.com/problems/number-of-1-bits/",
+      "difficulty": "Easy",
+      "topic": "Bit Manipulation",
+      "week": 55,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 146,
+      "name": "Counting Bits",
+      "link": "https://leetcode.com/problems/counting-bits/",
+      "difficulty": "Easy",
+      "topic": "Bit Manipulation",
+      "week": 55,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 147,
+      "name": "Reverse Bits",
+      "link": "https://leetcode.com/problems/reverse-bits/",
+      "difficulty": "Easy",
+      "topic": "Bit Manipulation",
+      "week": 57,
+      "day": "Mon",
+      "phase": 2
+    },
+    {
+      "id": 148,
+      "name": "Missing Number",
+      "link": "https://leetcode.com/problems/missing-number/",
+      "difficulty": "Easy",
+      "topic": "Bit Manipulation",
+      "week": 57,
+      "day": "Wed",
+      "phase": 2
+    },
+    {
+      "id": 149,
+      "name": "Sum of Two Integers",
+      "link": "https://leetcode.com/problems/sum-of-two-integers/",
+      "difficulty": "Medium",
+      "topic": "Bit Manipulation",
+      "week": 57,
+      "day": "Fri",
+      "phase": 2
+    },
+    {
+      "id": 150,
+      "name": "Reverse Integer",
+      "link": "https://leetcode.com/problems/reverse-integer/",
+      "difficulty": "Medium",
+      "topic": "Bit Manipulation",
+      "week": 58,
+      "day": "Mon",
+      "phase": 2
+    }
+  ],
+  "topics": [
+    "Arrays & Hashing",
+    "Two Pointers",
+    "Sliding Window",
+    "Stack",
+    "Binary Search",
+    "Linked List",
+    "Trees",
+    "Heap / Priority Queue",
+    "Backtracking",
+    "Tries",
+    "Graphs",
+    "1-D DP",
+    "2-D DP",
+    "Greedy",
+    "Intervals",
+    "Advanced Graphs",
+    "Math & Geometry",
+    "Bit Manipulation"
+  ]
+}
