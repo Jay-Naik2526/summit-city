@@ -332,6 +332,7 @@ function KeysPreview() {
 
 const REPO = 'https://github.com/Jay-Naik2526/summit-city';
 const PROFILE = 'https://github.com/Jay-Naik2526';
+const LINKEDIN = 'https://www.linkedin.com/in/jay-naik-68a00231a/';
 
 /** The name as a skyline at night: its windows light one by one as it comes into view */
 export function Footer({ onStart }: { onStart: () => void }) {
@@ -361,6 +362,10 @@ export function Footer({ onStart }: { onStart: () => void }) {
             <p className="lp-label">Jay</p>
             <a href={PROFILE} target="_blank" rel="noreferrer">
               GitHub
+              <ArrowUpRight size={16} strokeWidth={1.5} />
+            </a>
+            <a href={LINKEDIN} target="_blank" rel="noreferrer">
+              LinkedIn
               <ArrowUpRight size={16} strokeWidth={1.5} />
             </a>
             <a href={REPO} target="_blank" rel="noreferrer">
