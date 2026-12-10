@@ -11,11 +11,13 @@ import './styles/app.css';
 // The app itself loads only once someone is signed in
 const App = lazy(() => import('./App'));
 import { AuthGate } from './auth/AuthGate';
+import { Support } from './components/Support';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <AuthGate>
       <App />
     </AuthGate>
+    <Support />
   </StrictMode>,
 );

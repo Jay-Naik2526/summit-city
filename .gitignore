@@ -8,3 +8,4 @@ graphify-out/
 backups/
 *.tsbuildinfo
 .claude/settings.local.json
+brag-output*/
