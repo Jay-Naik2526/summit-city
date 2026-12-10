@@ -5300,12 +5300,50 @@ var ROLES = [
 ];
 var roleById = (id) => ROLES.find((r) => r.id === id);
 var DEPTH_RANK = { light: 0, basic: 1, core: 2, full: 3 };
+var OPTIONAL_PREP = {
+  "sde-product": ["aptitude"],
+  "sde-service": ["design"],
+  backend: ["aptitude"],
+  "ml-engineer": ["aptitude"],
+  "ai-engineer": ["aptitude"],
+  "data-engineer": ["aptitude"],
+  "cloud-engineer": ["sql", "aptitude"],
+  frontend: ["sql", "aptitude"],
+  fullstack: ["aptitude"],
+  mobile: ["sql", "aptitude"],
+  "data-analyst": ["core", "design"],
+  "data-scientist": ["design"],
+  devops: ["sql", "aptitude"],
+  security: ["sql", "design"],
+  qa: ["design"],
+  "business-analyst": ["core", "design"],
+  "product-manager": ["core", "design"],
+  embedded: ["sql", "design"]
+};
+function keyPrep(role) {
+  return role.prep.filter((s) => s !== "apps" && !OPTIONAL_PREP[role.id].includes(s)).slice(0, 2);
+}
 function combineRoles(ids) {
   const roles = ids.map(roleById).filter((r) => Boolean(r));
   const depth = roles.reduce((d, r) => DEPTH_RANK[r.depth] > DEPTH_RANK[d] ? r.depth : d, "light");
   const programs = [...new Set(roles.flatMap((r) => r.programs))];
-  const prep = ["role", ...roles[0]?.prep ?? ALL_PREP];
-  return { roles, depth, programs, prep };
+  const priority = {};
+  for (const s of ALL_PREP) {
+    if (roles.length === 0) priority[s] = "useful";
+    else if (roles.some((r) => keyPrep(r).includes(s))) priority[s] = "key";
+    else if (roles.every((r) => OPTIONAL_PREP[r.id].includes(s))) priority[s] = "optional";
+    else priority[s] = "useful";
+  }
+  priority.role = "key";
+  const rank = (s) => {
+    if (roles.length === 0) return ALL_PREP.indexOf(s);
+    const best = Math.min(...roles.map((r) => r.prep.indexOf(s)));
+    return best * 10 + roles[0].prep.indexOf(s) / 10;
+  };
+  const weight = { key: 0, useful: 1, optional: 2 };
+  const shared = [...ALL_PREP].sort((a, b) => weight[priority[a]] - weight[priority[b]] || rank(a) - rank(b));
+  const prep = ["role", ...shared];
+  return { roles, depth, programs, prep, priority };
 }
 var DEPTH_LABEL = {
   full: "All 150 problems",
