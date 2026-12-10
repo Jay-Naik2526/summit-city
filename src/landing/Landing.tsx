@@ -19,6 +19,7 @@ import { APTITUDE, CORE, DESIGN, QUESTIONS, SQL } from '../data/prep';
 import { addDays, todayISO } from '../lib/dates';
 import type { Mode } from '../auth/AuthPage';
 import { Personalise } from './Personalise';
+import { RoleSlots, toggleRole } from '../onboarding/RoleSlots';
 import { EASE, Reveal, Skyline, Stat, Words } from './parts';
 import '../styles/landing.css';
 
@@ -195,6 +196,22 @@ function Climb({ onStart }: { onStart: (m: Mode) => void }) {
               See how it’s built
             </a>
           </motion.div>
+          <motion.a
+            href="#roles"
+            className="lp-two"
+            initial={{ opacity: 0, y: 8 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 1.2, duration: 0.5, ease: EASE }}
+          >
+            <span className="lp-two-wins" aria-hidden>
+              <span />
+              <span />
+            </span>
+            <span>
+              <span className="lp-two-title">Pick up to 2 roles</span>
+              <span className="lp-two-line">Applying for two kinds of jobs? One plan covers both</span>
+            </span>
+          </motion.a>
         </motion.div>
 
         <motion.div className="lp-cue small muted" style={{ opacity: cueOpacity }} aria-hidden>
@@ -240,30 +257,41 @@ const READY = ROLES;
 const PREP_NAME: Record<string, string> = { role: 'Topics for the role', core: 'Core subjects', sql: 'SQL', aptitude: 'Aptitude', design: 'System design', stories: 'Story bank', apps: 'Applications' };
 
 function RolePicker({ onStart }: { onStart: (m: Mode) => void }) {
-  const [role, setRole] = useState<RoleId>('sde-product');
+  const [roles, setRoles] = useState<RoleId[]>(['sde-product']);
+  // Never leave the demo with no role: removing the last one is ignored
+  const pick = (id: RoleId) => setRoles((rs) => {
+    const next = toggleRole(rs, id);
+    return next.length ? next : rs;
+  });
   const answers = useMemo<Answers>(() => {
     const start = todayISO();
-    return { roles: [role], start, end: addDays(start, 181), hours: 12, days: ['Mon', 'Tue', 'Thu', 'Sat'], level: 'basics', known: [], lang: 'python', companies: [] };
-  }, [role]);
+    return { roles, start, end: addDays(start, 181), hours: 12, days: ['Mon', 'Tue', 'Thu', 'Sat'], level: 'basics', known: [], lang: 'python', companies: [] };
+  }, [roles]);
   const pv = useMemo(() => buildPreview(answers), [answers]);
-  const r = READY.find((x) => x.id === role)!;
 
   return (
     <section id="roles" className="lp-section lp-roles">
       <Reveal>
         <p className="eyebrow">Roles</p>
         <h2 className="display lp-h2">18 jobs, 18 different climbs</h2>
-        <p className="lp-lead">Pick a role. This is the plan it gets for six months at twelve hours a week. Yours is built from your own answers</p>
+        <p className="lp-lead">Tap a role, then tap a second to combine them. This is the plan they get for six months at twelve hours a week. Yours is built from your own answers</p>
+      </Reveal>
+      <Reveal className="lp-slots">
+        <RoleSlots roles={roles} title="Try it: pick up to 2 roles" onRemove={roles.length > 1 ? (id) => setRoles((rs) => rs.filter((r) => r !== id)) : undefined} />
       </Reveal>
 
       <div className="lp-roles-grid">
-        <div className="lp-role-list" role="radiogroup" aria-label="Role">
-          {READY.map((x) => (
-            <button key={x.id} role="radio" aria-checked={x.id === role} className={`lp-role${x.id === role ? ' on' : ''}`} onClick={() => setRole(x.id)}>
-              {x.id === role && <motion.span layoutId="lp-role-mark" className="lp-role-mark" transition={{ duration: 0.35, ease: EASE }} />}
-              <span className="lp-role-name">{x.name}</span>
-            </button>
-          ))}
+        <div className="lp-role-list" role="group" aria-label="Roles, pick up to two">
+          {READY.map((x) => {
+            const at = roles.indexOf(x.id);
+            return (
+              <button key={x.id} aria-pressed={at >= 0} className={`lp-role${at >= 0 ? ' on' : ''}`} onClick={() => pick(x.id)}>
+                {at >= 0 && <motion.span layoutId={`lp-role-mark-${at}`} className={`lp-role-mark${at === 1 ? ' second' : ''}`} transition={{ duration: 0.35, ease: EASE }} />}
+                <span className="lp-role-name">{x.name}</span>
+                {at >= 0 && <span className="lp-role-tag">{at === 0 ? 'Main' : 'Second'}</span>}
+              </button>
+            );
+          })}
         </div>
 
         <div className="lp-plan">
@@ -278,7 +306,7 @@ function RolePicker({ onStart }: { onStart: (m: Mode) => void }) {
 
           <AnimatePresence mode="wait">
             <motion.div
-              key={role}
+              key={roles.join('+')}
               className="lp-plan-detail"
               initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
@@ -310,7 +338,7 @@ function RolePicker({ onStart }: { onStart: (m: Mode) => void }) {
               <div>
                 <p className="lp-label">The interviews test</p>
                 <ul className="lp-plain">
-                  {r.tests.slice(0, 3).map((x) => (
+                  {roles.flatMap((id) => READY.find((x) => x.id === id)!.tests.slice(0, roles.length > 1 ? 2 : 3)).map((x) => (
                     <li key={x}>{x}</li>
                   ))}
                 </ul>

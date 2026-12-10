@@ -505,3 +505,18 @@
     padding: 12px 16px;
   }
 }
+
+/* The two role slots stay in view while scrolling the long list of roles */
+.ob .role-slots {
+  position: sticky;
+  top: 12px;
+  z-index: 2;
+  margin-bottom: 32px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+@media (max-width: 720px) {
+  .ob .role-slots {
+    position: static;
+    box-shadow: none;
+  }
+}

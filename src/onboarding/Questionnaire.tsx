@@ -4,7 +4,8 @@ import { AlertTriangle, ArrowLeft, ArrowRight, Check } from 'lucide-react';
 import { api, type User } from '../lib/api';
 import { addDays, diffDays, formatLong, formatMonthYear, todayISO } from '../lib/dates';
 import { BASE_PLAN, COMPANY_OPTIONS, DAYS, MAX_DAYS, MIN_DAYS, PROGRAM_INFO, buildPreview, companyLabel, programHours, programModules, type Answers, type Level, type Setup } from '../lib/setup';
-import { ROLE_GROUPS, roleById, type Depth, type PrepSection, type RoleId } from '../data/roles';
+import { RoleSlots, toggleRole } from './RoleSlots';
+import { ROLE_GROUPS, roleById, type Depth, type PrepSection } from '../data/roles';
 
 const DEPTH_COUNT: Record<Depth, number> = { full: 150, core: 75, basic: 40, light: 20 };
 import type { Lang } from '../types';
@@ -147,7 +148,8 @@ export function Questionnaire({
           >
             {step === 0 && (
               <>
-                <Head eyebrow={`Hi ${first}`} title="Which job are you aiming for" sub="Pick one. Add a second if you are applying for both. Each role comes with its own DSA depth, courses and prep order" />
+                <Head eyebrow={`Hi ${first}`} title="Which job are you aiming for" sub="Each role comes with its own DSA depth, courses and prep order" />
+                <RoleSlots roles={a.roles} onRemove={(id) => set('roles', a.roles.filter((r) => r !== id))} />
                 {ROLE_GROUPS.map((grp, gi) => (
                   <div key={grp.name} className="ob-role-group">
                     <p className="ob-group-title">{grp.name}</p>
@@ -444,11 +446,6 @@ export function Questionnaire({
       </footer>
     </div>
   );
-}
-
-function toggleRole(roles: RoleId[], id: RoleId): RoleId[] {
-  if (roles.includes(id)) return roles.filter((r) => r !== id);
-  return roles.length < 2 ? [...roles, id] : [roles[0], id];
 }
 
 function Head({ eyebrow, title, sub }: { eyebrow: string; title: string; sub: string }) {

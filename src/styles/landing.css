@@ -555,6 +555,61 @@
   }
 }
 
+/* Hero: two roles */
+.lp-two {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 24px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--amber-soft);
+  background: rgba(10, 12, 20, 0.6);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color 150ms var(--ease), background-color 150ms var(--ease);
+}
+.lp-two:hover {
+  border-color: var(--amber);
+  background: rgba(10, 12, 20, 0.8);
+}
+.lp-two > span:last-child {
+  display: grid;
+  gap: 2px;
+}
+.lp-two-wins {
+  display: grid;
+  grid-template-columns: repeat(2, 12px);
+  gap: 4px;
+}
+.lp-two-wins span {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  background: var(--amber);
+}
+.lp-two-title {
+  font-size: 15px;
+  font-weight: 500;
+}
+.lp-two-line {
+  color: var(--text-2);
+  font-size: 13px;
+}
+.lp-slots {
+  margin-top: 32px;
+}
+.lp-role-tag {
+  position: relative;
+  margin-left: auto;
+  color: var(--amber);
+  font-size: 12px;
+}
+.lp-role-mark.second::before {
+  background: transparent;
+  border: 2px solid var(--amber);
+}
+
 /* ------------------------------------------------ personalised, pinned */
 
 .lp-personal {
